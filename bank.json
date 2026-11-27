@@ -1,0 +1,1883 @@
+[
+ {
+  "seg": "Round 1",
+  "cat": "Guess the flag",
+  "min": 1,
+  "tm": 30,
+  "q": "Which country's flag is this?",
+  "vis": "<div class=\"flags one\"><svg viewBox=\"0 0 3 2\"><rect width=\"1\" height=\"2\" fill=\"#F77F00\"/><rect x=\"1\" width=\"1\" height=\"2\" fill=\"#fff\"/><rect x=\"2\" width=\"1\" height=\"2\" fill=\"#009E60\"/></svg></div>",
+  "o": [
+   "Ireland",
+   "Côte d'Ivoire",
+   "Italy",
+   "India"
+  ],
+  "a": 1,
+  "why": "Ireland's flag has the same colours in reverse: green is on the pole side. This one has orange next to the pole. The lesson: check the details before you answer.",
+  "ces": "Look at {little}'s flag. What shape is the red thing?",
+  "cesVis": "<svg viewBox=\"0 0 3 2\"><rect width=\"3\" height=\"2\" fill=\"#fff\"/><circle cx=\"1.5\" cy=\"1\" r=\".6\" fill=\"#BC002D\"/></svg>",
+  "cesA": "A circle. It's Japan's flag.",
+  "theme": 0,
+  "id": "q63pzof"
+ },
+ {
+  "seg": "Round 1",
+  "cat": "Guess the flag",
+  "min": 1,
+  "tm": 30,
+  "q": "One of these is Germany. Which one?",
+  "vis": "<div class=\"flags\"><figure><svg viewBox=\"0 0 3 2\"><rect width=\"1\" height=\"2\" fill=\"#000\"/><rect x=\"1\" width=\"1\" height=\"2\" fill=\"#FDDA24\"/><rect x=\"2\" width=\"1\" height=\"2\" fill=\"#EF3340\"/></svg><figcaption>A</figcaption></figure><figure><svg viewBox=\"0 0 3 2\"><rect width=\"3\" height=\".667\" fill=\"#000\"/><rect y=\".667\" width=\"3\" height=\".667\" fill=\"#DD0000\"/><rect y=\"1.333\" width=\"3\" height=\".667\" fill=\"#FFCE00\"/></svg><figcaption>B</figcaption></figure><figure><svg viewBox=\"0 0 3 2\"><rect width=\"3\" height=\".667\" fill=\"#FDB913\"/><rect y=\".667\" width=\"3\" height=\".667\" fill=\"#006A44\"/><rect y=\"1.333\" width=\"3\" height=\".667\" fill=\"#C1272D\"/></svg><figcaption>C</figcaption></figure></div>",
+  "o": [
+   "A",
+   "B",
+   "C",
+   "None of them"
+  ],
+  "a": 1,
+  "why": "Germany has horizontal stripes: black, red, gold. A is Belgium (vertical stripes, same colours). C is Lithuania.",
+  "ces": "Name the colours of flag B in Spanish.",
+  "cesA": "Negro, rojo, amarillo.",
+  "theme": 0,
+  "id": "qse06bb"
+ },
+ {
+  "seg": "Round 1",
+  "cat": "Geography",
+  "min": 1,
+  "tm": 30,
+  "q": "Which city is farther north: Ottawa or Rome?",
+  "o": [
+   "Ottawa",
+   "Rome",
+   "They're the same",
+   "Can't tell"
+  ],
+  "a": 0,
+  "why": "Ottawa is at about 45° north and Rome at about 42°. Europe feels warmer than its position on the map because ocean currents from the Gulf Stream carry warm water across the Atlantic.",
+  "ces": "In the morning, where does the sun come up: east or west?",
+  "cesA": "East.",
+  "theme": 0,
+  "id": "qz0kle3"
+ },
+ {
+  "seg": "Move",
+  "cat": "Move break",
+  "min": 2,
+  "tm": 120,
+  "q": "60-second wall sit, then 30 jumping jacks.",
+  "ces": "10 jumping jacks, counting out loud in French.",
+  "cesA": "un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix",
+  "theme": 0,
+  "id": "qww8nlv"
+ },
+ {
+  "seg": "Round 2",
+  "cat": "Scam awareness",
+  "min": 3,
+  "tm": 90,
+  "q": "This text just arrived. Write down 3 red flags.",
+  "vis": "<div class=\"phone\"><div class=\"from\">Text message · +1 (438) 555-0147</div><div class=\"bub\">PARCEL XPRESS: Your package is on hold due to an unpaid customs fee of $1.99. Pay within 24 hours or it will be returned: <u>parcel-xpress-help.co/pay</u></div></div><p class=\"note\">A made-up example built for practice.</p>",
+  "ans": "Red flags (+1 each, max 3):",
+  "list": [
+   "Urgency: “within 24 hours” is meant to rush you.",
+   "A tiny fee: $1.99 is the bait. The real goal is your card number.",
+   "The link isn't the company's real website, and it comes from a random phone number.",
+   "You weren't expecting a package.",
+   "What to do: don't click. Go to the company's real app or website yourself."
+  ],
+  "stat": "Canadians reported losing over $704 million to fraud in 2025, and the Anti-Fraud Centre estimates only 5–10% of fraud is ever reported.",
+  "src": "Source: Competition Bureau / Canadian Anti-Fraud Centre, March 2026",
+  "ces": "A stranger at the door says they have a present for you. Do you open the door?",
+  "cesA": "No. Go get a grown-up.",
+  "theme": 0,
+  "id": "q10xb144"
+ },
+ {
+  "seg": "Round 2",
+  "cat": "Guess the number",
+  "min": 2,
+  "tm": 45,
+  "q": "In 2025, about how many people in Canada died EACH DAY from opioid poisoning?",
+  "sub": "Write a number. Closest gets +2.",
+  "ans": "About 15 people a day — 5,608 in the year.",
+  "list": [
+   "That's down 23% from 2024, but still 15 families a day.",
+   "More than half of these deaths involved fentanyl.",
+   "Fentanyl can't be seen, smelled or tasted, and it turns up in pills made to look like real medicine."
+  ],
+  "src": "Source: Public Health Agency of Canada, June 2026; Statistics Canada, Aug 2026",
+  "ces": "Who is allowed to give you medicine?",
+  "cesA": "Mom, a doctor, or a grown-up Mom says is OK. Never take pills you find.",
+  "theme": 0,
+  "id": "q1e7fz0r"
+ },
+ {
+  "seg": "Round 2",
+  "cat": "What would you do?",
+  "min": 3,
+  "tm": 60,
+  "q": "At a party, an older teen offers you a pill: “It's from a pharmacy, it just helps you relax.” Best move?",
+  "o": [
+   "Take half to be safe",
+   "Say no, leave, and text Mom the code word",
+   "Put it in your pocket to decide later",
+   "Take it only if your friends do"
+  ],
+  "a": 1,
+  "why": "A pill handed out at a party can be fake and contain fentanyl, and half a pill isn't safer. Holding onto it is risky too. A family code word gets you out with no questions asked that night.",
+  "extra": "Discuss: pick our family code word right now.",
+  "ces": "Practise saying it loudly: “No thank you!” Someone offers you candy you don't know. What do you say?",
+  "cesA": "“No thank you!” Then tell Mom.",
+  "theme": 0,
+  "id": "qxa8vun"
+ },
+ {
+  "seg": "Task",
+  "cat": "Chore sprint",
+  "min": 3,
+  "tm": 180,
+  "q": "Water every plant in the house.",
+  "ces": "{little} carries the small watering can and counts every plant out loud.",
+  "cesA": "+2 if he counts them all correctly.",
+  "theme": 0,
+  "id": "q1yhnrqn"
+ },
+ {
+  "seg": "Round 3",
+  "cat": "Grammar",
+  "min": 1.5,
+  "tm": 60,
+  "q": "Rewrite this sentence correctly:",
+  "vis": "<div class=\"card\" style=\"font-size:clamp(24px,2.4vw,38px);font-weight:600\">“Their going to leave there bags over they're.”</div>",
+  "ans": "“They're going to leave their bags over there.”",
+  "list": [
+   "They're = they are.",
+   "Their = belongs to them.",
+   "There = a place.",
+   "+1 for each fix (max 3)."
+  ],
+  "ces": "Say “please” and “thank you” in English, French and Spanish.",
+  "cesA": "please / s'il te plaît / por favor · thank you / merci / gracias",
+  "theme": 0,
+  "id": "q1rcsem2"
+ },
+ {
+  "seg": "Round 3",
+  "cat": "Dictionary race",
+  "min": 1.5,
+  "tm": 90,
+  "q": "Paper dictionary only: find “prudent”. Read its definition, then use it in a sentence about money.",
+  "ans": "Prudent: careful and sensible, thinking about the future before acting.",
+  "list": [
+   "First correct definition: +2.",
+   "Best money sentence (Mom's choice): +1.",
+   "Example: “It's prudent to save half of your birthday money.”"
+  ],
+  "ces": "Find the letter P in the big dictionary and point to it.",
+  "cesA": "+1 when he finds it.",
+  "theme": 0,
+  "id": "q15o1pay"
+ },
+ {
+  "seg": "Create",
+  "cat": "Drawing",
+  "min": 4,
+  "tm": 240,
+  "q": "Draw a picture that shows what TRUST looks like. No words allowed.",
+  "sub": "Afterwards, each artist explains their drawing in 20 seconds. Mom awards 1–3 for the idea, not the art.",
+  "ces": "Draw our family. Who's in it?",
+  "cesA": "+2 for a finished drawing he can explain.",
+  "theme": 0,
+  "id": "qx1y4mr"
+ },
+ {
+  "seg": "Round 4",
+  "cat": "Online safety",
+  "min": 3,
+  "tm": 60,
+  "q": "A player you met in a game is really nice and gives you a free skin. Then: “Let's move to Snap. Don't tell your parents, they wouldn't get it.” Biggest red flag?",
+  "o": [
+   "The free gift",
+   "Moving to a private app",
+   "Asking you to keep it secret from your parents",
+   "Being nice"
+  ],
+  "a": 2,
+  "why": "Gifts, moving to a private app and secrecy together are the pattern to watch for, and the request for secrecy is the loudest alarm. A safe person never asks you to hide them from your parents.",
+  "stat": "In 2024, Cybertip.ca received an average of 6 sextortion reports a day — someone threatening to share private photos unless the teen pays or sends more. When the gender was known, 83% of victims were boys, usually pressured for money.",
+  "extra": "Family rule: if anyone threatens you online, you will NOT be in trouble for telling Mom. Don't pay, screenshot everything, and we report it together at cybertip.ca.",
+  "src": "Source: Cybertip.ca (Canadian Centre for Child Protection), 2024 data",
+  "ces": "Surprises are fun. A secret that makes you feel worried: what do you do with it?",
+  "cesA": "Tell Mom. Always.",
+  "theme": 0,
+  "id": "qroztuc"
+ },
+ {
+  "seg": "Team",
+  "cat": "Team Protein Lab",
+  "min": 15,
+  "tm": 900,
+  "q": "Make one plate for every person. ~20 g of protein each, in 15 minutes.",
+  "sub": "Pick a leader, split the jobs, go.",
+  "html": "<div class=\"card\"><h3>Protein cheat sheet (approx.)</h3><table><tr><td>2 large eggs</td><td class=\"num\">12 g</td></tr><tr><td>¾ cup Greek yogurt</td><td class=\"num\">15 g</td></tr><tr><td>1 can tuna, drained</td><td class=\"num\">25 g</td></tr><tr><td>75 g cooked chicken</td><td class=\"num\">22 g</td></tr><tr><td>¾ cup cooked lentils or chickpeas</td><td class=\"num\">11–13 g</td></tr><tr><td>1 cup milk</td><td class=\"num\">8–9 g</td></tr><tr><td>2 tbsp peanut butter</td><td class=\"num\">7 g</td></tr></table></div><p class=\"note\">Plate rule: half vegetables and fruit, a quarter protein, a quarter whole grains (Canada's Food Guide).</p>",
+  "ces": "{little}'s job: set every place at the table and add fruit to each plate.",
+  "cesA": "Team points go to him too.",
+  "theme": 0,
+  "id": "q19cjc4t"
+ },
+ {
+  "seg": "Langue",
+  "cat": "Français",
+  "min": 1,
+  "tm": 60,
+  "q": "Traduis en français : “I'm hungry. Can I have some water, please?”",
+  "ans": "« J'ai faim. Est-ce que je peux avoir de l'eau, s'il te plaît ? »",
+  "list": [
+   "+1 for each sentence.",
+   "“S'il vous plaît” is also correct; it's the polite form for adults and strangers."
+  ],
+  "ces": "Dis « bonjour » et « merci » à Maman.",
+  "cesA": "+1",
+  "theme": 0,
+  "id": "qp7f7zx"
+ },
+ {
+  "seg": "Idioma",
+  "cat": "Español",
+  "min": 1,
+  "tm": 60,
+  "q": "En español: escribe 5 frutas en 60 segundos.",
+  "ans": "Examples: manzana, plátano, naranja, fresa, uva, piña, sandía, pera, mango.",
+  "list": [
+   "+1 per correct fruit (max 5).",
+   "Spelling counts. Mom checks the accents."
+  ],
+  "ces": "Name one fruit in Spanish.",
+  "cesA": "Manzana, plátano… +1",
+  "theme": 0,
+  "id": "qmmjvk1"
+ },
+ {
+  "seg": "Lightning",
+  "cat": "History",
+  "min": 0.5,
+  "tm": 20,
+  "q": "Canadians became legally “Canadian citizens” in which year?",
+  "o": [
+   "1867",
+   "1931",
+   "1947",
+   "1982"
+  ],
+  "a": 2,
+  "why": "Before the Canadian Citizenship Act took effect on January 1, 1947, Canadians were legally British subjects. Confederation in 1867 created the country, but not the citizenship.",
+  "ces": "What country do we live in?",
+  "cesA": "Canada!",
+  "theme": 0,
+  "id": "q691ehe"
+ },
+ {
+  "seg": "Lightning",
+  "cat": "Manners and safety",
+  "min": 0.5,
+  "tm": 20,
+  "q": "The home phone rings and Mom is in the shower. Best answer?",
+  "o": [
+   "“She's not home.”",
+   "“She can't come to the phone right now — may I take a message?”",
+   "“Who is this?” and hang up",
+   "Let it ring forever"
+  ],
+  "a": 1,
+  "why": "It's polite, and it doesn't tell a stranger you're home alone. Write down the name, number and message.",
+  "ces": "Say our home address out loud.",
+  "cesA": "Practise it until he can say it alone.",
+  "theme": 0,
+  "id": "qsto07b"
+ },
+ {
+  "seg": "Lightning",
+  "cat": "Estimate",
+  "min": 0.5,
+  "tm": 30,
+  "q": "If you're on your phone 4 hours a day, how many FULL DAYS is that in a year?",
+  "o": [
+   "About 15",
+   "About 30",
+   "About 61",
+   "About 120"
+  ],
+  "a": 2,
+  "why": "4 × 365 = 1,460 hours. ÷ 24 = about 61 days, two whole months every year.",
+  "ces": "Count to 20 as fast as you can!",
+  "cesA": "+1",
+  "theme": 0,
+  "id": "qwcngs1"
+ },
+ {
+  "seg": "Round 1",
+  "cat": "Guess the flag",
+  "min": 1,
+  "tm": 30,
+  "q": "These are two DIFFERENT countries' flags. Which one is Romania?",
+  "vis": "<div class=\"flags\"><figure><svg viewBox=\"0 0 3 2\"><rect width=\"1\" height=\"2\" fill=\"#002B7F\"/><rect x=\"1\" width=\"1\" height=\"2\" fill=\"#FCD116\"/><rect x=\"2\" width=\"1\" height=\"2\" fill=\"#CE1126\"/></svg><figcaption>A</figcaption></figure><figure><svg viewBox=\"0 0 3 2\"><rect width=\"1\" height=\"2\" fill=\"#001a4d\"/><rect x=\"1\" width=\"1\" height=\"2\" fill=\"#FECB00\"/><rect x=\"2\" width=\"1\" height=\"2\" fill=\"#C60C30\"/></svg><figcaption>B</figcaption></figure></div>",
+  "o": [
+   "A",
+   "B",
+   "They're the same flag",
+   "Neither"
+  ],
+  "a": 0,
+  "why": "Romania and Chad have almost identical flags. Chad's blue is darker, so A, with the brighter blue, is Romania. The lesson: two things can look the same and still be different. Check the details.",
+  "ces": "Count the colours on flag A.",
+  "cesA": "Three: blue, yellow, red.",
+  "theme": 1,
+  "id": "qltxs33"
+ },
+ {
+  "seg": "Round 1",
+  "cat": "Geography",
+  "min": 1,
+  "tm": 30,
+  "q": "Which city is farther WEST: Reno, Nevada or Los Angeles, California?",
+  "o": [
+   "Los Angeles",
+   "Reno",
+   "Same",
+   "Can't tell"
+  ],
+  "a": 1,
+  "why": "Reno is at about 119.8° W and Los Angeles at about 118.2° W. California's coast angles to the southeast, so Reno ends up farther west. Maps fool your gut, so check.",
+  "ces": "Name an animal that lives in the forest.",
+  "cesA": "Any real forest animal earns +1.",
+  "theme": 1,
+  "id": "q1if26gx"
+ },
+ {
+  "seg": "Move",
+  "cat": "Breathe, then move",
+  "min": 2,
+  "tm": 120,
+  "q": "1 minute of box breathing, then 1 minute of squats.",
+  "sub": "Box breathing: breathe in 4 seconds, hold 4, out 4, hold 4. It's a real tool for calming down before a test, a game, or a fight.",
+  "ces": "Blow out 5 pretend birthday candles slowly, then do 10 squats.",
+  "cesA": "+1",
+  "theme": 1,
+  "id": "q1fb5j1g"
+ },
+ {
+  "seg": "Round 2",
+  "cat": "Trend check: looksmaxxing",
+  "min": 3,
+  "tm": 60,
+  "q": "Looksmaxxing videos say “bone smashing” (hitting your face with a hard object) will sharpen your jaw. What's true?",
+  "o": [
+   "It works if you're careful",
+   "It means deliberately injuring your bones, and doctors warn it causes real damage",
+   "Only adults can do it safely",
+   "It's just a joke, nobody does it"
+  ],
+  "a": 1,
+  "why": "Bone smashing means trying to cause small fractures on purpose. Doctors at children's hospitals report a rise in body-image problems and injuries linked to these trends. Softer tips like “mewing” are sold as jaw-shapers too, and those claims aren't backed by science.",
+  "extra": "Discuss: who makes money when you feel bad about your face? What makes a person attractive that has nothing to do with bones?",
+  "src": "Sources: Johns Hopkins All Children's Hospital (2026); Nationwide Children's Hospital (2026); University of Michigan Health Lab",
+  "ces": "Name one thing you like about yourself that isn't how you look.",
+  "cesA": "+2 for any real answer.",
+  "theme": 1,
+  "id": "qngg1ug"
+ },
+ {
+  "seg": "Round 2",
+  "cat": "Guess the number",
+  "min": 2,
+  "tm": 45,
+  "q": "What % of Canadian students in grades 7–12 said they vaped in the past month?",
+  "sub": "Write a number. Closest gets +2.",
+  "ans": "17%: about 1 in 6 students.",
+  "list": [
+   "8% of students vaped daily, which experts call one of the highest rates in the world.",
+   "63% of students who vaped mostly used fruit flavours, which are designed to taste like candy.",
+   "Ask: why would a company make an addictive product taste like mango?"
+  ],
+  "src": "Source: Health Canada, Canadian Student Tobacco, Alcohol and Drugs Survey 2021–22 (the latest national student vaping figures)",
+  "ces": "Is smoke good or bad for your lungs?",
+  "cesA": "Bad. Lungs need clean air.",
+  "theme": 1,
+  "id": "q1qi5vks"
+ },
+ {
+  "seg": "Round 2",
+  "cat": "Nicotine pouches",
+  "min": 1,
+  "tm": 30,
+  "q": "In Canada, where can nicotine pouches legally be sold?",
+  "o": [
+   "Any corner store",
+   "Behind the counter at a pharmacy, for adults trying to quit smoking",
+   "Online to anyone",
+   "School vending machines"
+  ],
+  "a": 1,
+  "why": "Health Canada treats nicotine pouches as a quit-smoking aid. Since 2024 they can only be sold behind the pharmacy counter, to adults, and not for recreational use. If a teen has them, someone broke the rules to get them.",
+  "src": "Source: Health Canada public advisory (2024); CTV News (Sept 2026)",
+  "ces": "You find a tiny packet you don't know. Do you put it in your mouth?",
+  "cesA": "No! Show a grown-up.",
+  "theme": 1,
+  "id": "quh7cok"
+ },
+ {
+  "seg": "Survival",
+  "cat": "Fire",
+  "min": 1,
+  "tm": 30,
+  "q": "What 3 things does every fire need?",
+  "sub": "Write all three.",
+  "ans": "Heat, fuel and oxygen: the fire triangle.",
+  "list": [
+   "Take any one away and the fire dies. That's why a lid smothers a grease fire: it cuts off the oxygen.",
+   "To build a campfire, start small and work up: tinder (dry grass, birch bark), then kindling (thin sticks), then bigger wood.",
+   "+1 for each correct item."
+  ],
+  "ces": "If the smoke alarm beeps, what do you do?",
+  "cesA": "Get out, go to our family meeting spot outside, and stay out.",
+  "theme": 1,
+  "id": "qz2uj15"
+ },
+ {
+  "seg": "Survival",
+  "cat": "Alone: lost in the woods",
+  "min": 1.5,
+  "tm": 45,
+  "q": "You're alone, lost on a trail, and it's getting dark. What's the FIRST thing you do?",
+  "o": [
+   "Keep walking to find the trail",
+   "Stop, stay where you are, and make yourself easy to find",
+   "Run toward any sound",
+   "Climb a tree to look around"
+  ],
+  "a": 1,
+  "why": "Searchers find people who stay put much faster than people who wander. Stay where you are, put on extra layers, and make noise. Three whistle blasts is the signal for help. Wear bright colours so you can be seen.",
+  "ces": "If you get lost at the park, what do you do?",
+  "cesA": "Stay where you are and shout for Mom. Or ask a mom with kids or a worker.",
+  "theme": 1,
+  "id": "q1hk0n3"
+ },
+ {
+  "seg": "Survival",
+  "cat": "Alone: through the ice",
+  "min": 1.5,
+  "tm": 45,
+  "q": "You fall through ice into freezing water. What do you do in the FIRST minute?",
+  "o": [
+   "Swim hard right away",
+   "Control your breathing",
+   "Take off your winter coat",
+   "Yell until help comes"
+  ],
+  "a": 1,
+  "why": "Cold water makes you gasp uncontrollably, and that shock passes in about 1 minute. Experts call it the 1-10-1 rule: about 1 minute to get your breathing under control, about 10 minutes of useful movement to get yourself out, and about 1 hour before the cold knocks you out. Turn back the way you came, kick your legs out flat behind you, pull yourself onto the ice, then roll away. Don't stand up.",
+  "ces": "Can you walk on the lake ice without a grown-up?",
+  "cesA": "Never.",
+  "theme": 1,
+  "id": "q1qvi61l"
+ },
+ {
+  "seg": "Team",
+  "cat": "Operation Reset",
+  "min": 8,
+  "tm": 480,
+  "q": "8 minutes to reset the kitchen AND living room to Mom's standard.",
+  "sub": "Pick a leader, split the jobs, go.",
+  "ces": "{little}'s job: every toy and cushion goes back where it belongs.",
+  "cesA": "Team points go to him too.",
+  "theme": 1,
+  "id": "qcw0uaw"
+ },
+ {
+  "seg": "Round 3",
+  "cat": "Looking out for a friend",
+  "min": 4,
+  "tm": 90,
+  "q": "A friend has been quiet for weeks, gave you her favourite hoodie, and texted “everyone would be better off without me.” She says “promise you won't tell.” What do you do?",
+  "o": [
+   "Keep the promise. Friends keep secrets",
+   "Tell her to cheer up",
+   "Ask her directly if she's thinking about suicide, and tell a trusted adult right away",
+   "Wait and see if it gets worse"
+  ],
+  "a": 2,
+  "why": "Giving away things she loves, pulling away, and saying others would be better off without her are warning signs. Asking directly does not put the idea in someone's head. It shows you care. A promise to keep someone's life in danger secret is one you break. Telling an adult is how you save a friend, not betray her.",
+  "extra": "Numbers to know: call or text 9-8-8, any time. Kids Help Phone: 1-800-668-6868, or text CONNECT to 686868. If someone's life is in danger right now, call 911.",
+  "src": "Sources: Public Health Agency of Canada, “Preventing suicide: when and how to help”; 988.ca; Kids Help Phone",
+  "ces": "When you feel super sad or super mad, what can you do?",
+  "cesA": "Tell a grown-up, take big breaths, ask for a hug.",
+  "theme": 1,
+  "id": "q1rsjcbi"
+ },
+ {
+  "seg": "Round 3",
+  "cat": "Grammar",
+  "min": 1,
+  "tm": 45,
+  "q": "Fix this sentence:",
+  "vis": "<div class=\"card\" style=\"font-size:clamp(24px,2.4vw,38px);font-weight:600\">“The dog wagged it's tail because its happy.”</div>",
+  "ans": "“The dog wagged its tail because it's happy.”",
+  "list": [
+   "It's = it is.",
+   "Its = belongs to it, with no apostrophe (like his, hers).",
+   "+1 for each fix."
+  ],
+  "ces": "What sound does the letter P make?",
+  "cesA": "“Puh”, as in pizza.",
+  "theme": 1,
+  "id": "q1ql5v3p"
+ },
+ {
+  "seg": "Create",
+  "cat": "Drawing",
+  "min": 4,
+  "tm": 240,
+  "q": "Draw what PRESSURE feels like. No words.",
+  "sub": "Explain it in 20 seconds. Mom awards 1–3 for the idea.",
+  "ces": "Draw what HAPPY looks like.",
+  "cesA": "+2 for a finished drawing.",
+  "theme": 1,
+  "id": "q12aiu3b"
+ },
+ {
+  "seg": "Nutrition",
+  "cat": "Read the label",
+  "min": 1.5,
+  "tm": 45,
+  "q": "Which cereal gives more protein per gram?",
+  "vis": "<div class=\"grid2\"><div class=\"card\"><h3>Cereal A</h3>Serving: 30 g<br>Protein: 3 g</div><div class=\"card\"><h3>Cereal B</h3>Serving: 60 g<br>Protein: 5 g</div></div>",
+  "o": [
+   "A",
+   "B",
+   "Same",
+   "Can't tell"
+  ],
+  "a": 0,
+  "why": "B looks better because 5 is more than 3, but its serving is twice as big. Per 30 g, B has only 2.5 g. Always compare the same serving size. Companies choose serving sizes that make their numbers look good.",
+  "ces": "Which is the healthy snack: an apple or candy?",
+  "cesA": "The apple.",
+  "theme": 1,
+  "id": "qtfhw9k"
+ },
+ {
+  "seg": "Team",
+  "cat": "Lunch Lab",
+  "min": 8,
+  "tm": 480,
+  "q": "Pack tomorrow's lunches. Each needs ~20 g of protein, a vegetable or fruit, and a whole grain.",
+  "sub": "Pick a leader, split the jobs, go.",
+  "html": "<div class=\"card\"><h3>Protein cheat sheet (approx.)</h3><table><tr><td>2 large eggs</td><td class=\"num\">12 g</td></tr><tr><td>¾ cup Greek yogurt</td><td class=\"num\">15 g</td></tr><tr><td>1 can tuna, drained</td><td class=\"num\">25 g</td></tr><tr><td>75 g cooked chicken</td><td class=\"num\">22 g</td></tr><tr><td>¾ cup cooked chickpeas</td><td class=\"num\">11 g</td></tr><tr><td>1 cup milk</td><td class=\"num\">8–9 g</td></tr><tr><td>2 tbsp peanut butter</td><td class=\"num\">7 g</td></tr></table></div>",
+  "ces": "{little} picks the fruit and puts one in every lunch bag.",
+  "cesA": "Team points go to him too.",
+  "theme": 1,
+  "id": "qzuklt9"
+ },
+ {
+  "seg": "Langue",
+  "cat": "Français",
+  "min": 1,
+  "tm": 30,
+  "q": "Que veut dire « Au secours ! » ?",
+  "o": [
+   "Hello!",
+   "Help!",
+   "Goodbye!",
+   "Hurry up!"
+  ],
+  "a": 1,
+  "why": "« Au secours ! » means “Help!” It's worth knowing in every language you speak. In Spanish: « ¡Socorro! » or « ¡Ayuda! »",
+  "ces": "How do you say “Mom” in French?",
+  "cesA": "Maman.",
+  "theme": 1,
+  "id": "q16qo8nh"
+ },
+ {
+  "seg": "Idioma",
+  "cat": "Español",
+  "min": 1,
+  "tm": 30,
+  "q": "¿Cómo se dice “I don't feel well” en español?",
+  "o": [
+   "No me siento bien",
+   "No tengo hambre",
+   "Estoy muy bien",
+   "No me gusta"
+  ],
+  "a": 0,
+  "why": "“No me siento bien.” The others mean “I'm not hungry,” “I'm very well,” and “I don't like it.” Useful at school, at a friend's house, or abroad.",
+  "ces": "¿Cómo estás?",
+  "cesA": "“¡Bien, gracias!”",
+  "theme": 1,
+  "id": "q5d4f38"
+ },
+ {
+  "seg": "Lightning",
+  "cat": "History",
+  "min": 0.5,
+  "tm": 20,
+  "q": "Whose traditional territory are Ottawa and Gatineau on?",
+  "o": [
+   "Algonquin Anishinaabe",
+   "Haudenosaunee",
+   "Cree",
+   "Inuit"
+  ],
+  "a": 0,
+  "why": "The Ottawa River valley is the traditional, unceded territory of the Algonquin Anishinaabe people.",
+  "ces": "How do you say “hello” in Spanish?",
+  "cesA": "¡Hola!",
+  "theme": 1,
+  "id": "q16h79vj"
+ },
+ {
+  "seg": "Lightning",
+  "cat": "Estimate",
+  "min": 0.5,
+  "tm": 30,
+  "q": "If someone spends $25 a week on vapes, how much is that over 2 years?",
+  "o": [
+   "$520",
+   "$1,300",
+   "$2,600",
+   "$5,200"
+  ],
+  "a": 2,
+  "why": "$25 × 52 weeks × 2 years = $2,600. Nicotine is addictive, so the spending is hard to stop.",
+  "ces": "Which is more: 10 candies or 2 candies?",
+  "cesA": "10.",
+  "theme": 1,
+  "id": "qi500x5"
+ },
+ {
+  "seg": "Round 1",
+  "cat": "What it really costs",
+  "min": 2,
+  "tm": 90,
+  "q": "You want a $140 hoodie. A parent earns $80,000 a year and works 50 hours a week. How many hours does she work to pay for it?",
+  "sub": "Assume 52 weeks a year. Ignore taxes (for now).",
+  "o": [
+   "About 1 hour",
+   "About 2 hours",
+   "About 4.5 hours",
+   "About 10 hours"
+  ],
+  "a": 2,
+  "why": "50 hours × 52 weeks = 2,600 hours a year. $80,000 ÷ 2,600 = about $30.77 an hour. $140 ÷ $30.77 = about 4.5 hours. That's nearly half of one of her 10-hour workdays, for one hoodie.",
+  "ces": "Which costs more: a car or a candy?",
+  "cesA": "A car! Way more.",
+  "theme": 2,
+  "id": "q10x77kj"
+ },
+ {
+  "seg": "Round 1",
+  "cat": "What it really costs",
+  "min": 1.5,
+  "tm": 60,
+  "q": "Now add taxes. If about 25% of her pay goes to taxes, how many hours does the hoodie take?",
+  "o": [
+   "4.5 hours",
+   "About 6 hours",
+   "8 hours",
+   "3 hours"
+  ],
+  "a": 1,
+  "why": "Take-home pay is 75% of $30.77, about $23.08 an hour. $140 ÷ $23.08 = about 6 hours. The price tag hides the real cost: the hours someone worked to earn it, after tax.",
+  "extra": "Discuss: is the hoodie worth 6 hours of Mom's life? What would be?",
+  "ces": "Put 3 coins in the piggy bank, counting them out loud.",
+  "cesA": "+1",
+  "theme": 2,
+  "id": "q1odee2i"
+ },
+ {
+  "seg": "Round 2",
+  "cat": "Guess the number",
+  "min": 2,
+  "tm": 45,
+  "q": "How many people in the world live on less than $3 a DAY?",
+  "sub": "Write a number. Closest gets +2.",
+  "ans": "About 824 million people: roughly 1 in 10 people on Earth (2024).",
+  "list": [
+   "That's about 20 times the population of Canada.",
+   "$3 a day has to cover food, water, shelter, school, and medicine.",
+   "Nearly half of the world lives on less than $8.30 a day."
+  ],
+  "src": "Source: World Bank Global Poverty Update, September 2026; World Bank “Measuring Poverty”",
+  "ces": "Name 3 things you ate today.",
+  "cesA": "+1",
+  "theme": 2,
+  "id": "qdgsf2s"
+ },
+ {
+  "seg": "Round 2",
+  "cat": "Perspective math",
+  "min": 1.5,
+  "tm": 60,
+  "q": "Someone living on $3 a day wants that same $140 hoodie. If they spent NOTHING on food, how many days would it take to save?",
+  "o": [
+   "About 5 days",
+   "About 14 days",
+   "About 47 days",
+   "About 140 days"
+  ],
+  "a": 2,
+  "why": "$140 ÷ $3 = 46.7, so about 47 days of every dollar they have, with no food. For Mom it's about 6 hours.",
+  "ces": "Say thank you for 3 things you have.",
+  "cesA": "+2",
+  "theme": 2,
+  "id": "q1n3dp7d"
+ },
+ {
+  "seg": "Move",
+  "cat": "The water carry",
+  "min": 3,
+  "tm": 180,
+  "q": "Carry a full water jug or bucket around the house for 3 minutes without setting it down.",
+  "sub": "Afterwards: did you spill any? How would you feel doing this every morning before school?",
+  "html": "<div class=\"card\" style=\"margin-top:6px\"><b>The number:</b> about 2.1 billion people, 1 in 4 on Earth, don't have safely managed drinking water at home. 106 million drink straight from rivers, ponds or other untreated sources.<div class=\"note\">Source: WHO / UNICEF Joint Monitoring Programme, August 2025</div></div>",
+  "ces": "Carry a full cup of water across the room without spilling.",
+  "cesA": "+2 if no spills.",
+  "theme": 2,
+  "id": "q6jn4jm"
+ },
+ {
+  "seg": "Round 3",
+  "cat": "Gratitude round",
+  "min": 3,
+  "tm": 180,
+  "q": "Write 3 things you have that someone living on $3 a day probably doesn't, and 1 thing you could actually do about it.",
+  "sub": "Read your list out loud. Mom awards 1–3 for thoughtfulness. “Clean water from a tap” counts. “Everything” doesn't.",
+  "ces": "Draw 3 things you're happy you have.",
+  "cesA": "+2",
+  "theme": 2,
+  "id": "q1d4x0pb"
+ },
+ {
+  "seg": "Round 3",
+  "cat": "Needs vs wants",
+  "min": 2,
+  "tm": 75,
+  "q": "Sort these into NEEDS and WANTS on your paper.",
+  "vis": "<div class=\"card\" style=\"font-size:clamp(20px,2vw,30px)\">Winter coat · $140 hoodie · Groceries · Uber Eats · Rent · New phone case · Bus pass · Concert ticket</div>",
+  "ans": "Needs: winter coat, groceries, rent, bus pass. Wants: hoodie, Uber Eats, phone case, concert ticket.",
+  "list": [
+   "+1 for each correct pair.",
+   "Disagree with one? Defend it in one sentence. A good argument earns the point.",
+   "Rule: pay for needs first, save next, then spend on wants."
+  ],
+  "ces": "Water or a toy: which one do you NEED?",
+  "cesA": "Water.",
+  "theme": 2,
+  "id": "qs33bko"
+ },
+ {
+  "seg": "Create",
+  "cat": "Drawing",
+  "min": 4,
+  "tm": 240,
+  "q": "Draw what being RICH means, without drawing any money.",
+  "sub": "Explain it in 20 seconds. Mom awards 1–3 for the idea.",
+  "ces": "Draw your favourite thing to do with the family.",
+  "cesA": "+2",
+  "theme": 2,
+  "id": "q1bzt98b"
+ },
+ {
+  "seg": "Round 4",
+  "cat": "Make money grow",
+  "min": 1,
+  "tm": 45,
+  "q": "You invest $1,000 at 6% a year. About how many years until it doubles?",
+  "sub": "Hint: the Rule of 72. Divide 72 by the interest rate.",
+  "o": [
+   "6 years",
+   "12 years",
+   "20 years",
+   "72 years"
+  ],
+  "a": 1,
+  "why": "72 ÷ 6 = 12 years. Money earning interest on its interest is called compound interest, and starting young gives it more time to work.",
+  "ces": "Count to 12 in Spanish.",
+  "cesA": "uno … doce",
+  "theme": 2,
+  "id": "q652e9m"
+ },
+ {
+  "seg": "Round 4",
+  "cat": "The credit card trap",
+  "min": 1.5,
+  "tm": 60,
+  "q": "You put $500 on a credit card that charges 20% interest a year and pay nothing back. About what do you owe after 1 year?",
+  "o": [
+   "$500",
+   "$520",
+   "About $600, or more",
+   "$1,000"
+  ],
+  "a": 2,
+  "why": "20% of $500 is $100, so about $600. It's actually a bit more, because cards usually add interest every month. A card is borrowed money, not free money.",
+  "ces": "If you borrow a toy, do you give it back?",
+  "cesA": "Yes!",
+  "theme": 2,
+  "id": "q1oc6jmo"
+ },
+ {
+  "seg": "Round 4",
+  "cat": "Scam: easy money",
+  "min": 2,
+  "tm": 60,
+  "q": "Someone on Instagram offers you $500 to “let them use your bank account for a quick transfer.” What is this?",
+  "o": [
+   "A great side hustle",
+   "A money mule scam, which uses your account to move stolen money",
+   "A normal bank thing",
+   "A giveaway"
+  ],
+  "a": 1,
+  "why": "Criminals use teens' accounts to move stolen money. You're the one whose name is on the account, so you can lose it and be in serious legal trouble. Never share your bank details or card. Tell Mom.",
+  "ces": "If someone you don't know asks for Mom's card, what do you do?",
+  "cesA": "Say no and tell Mom.",
+  "theme": 2,
+  "id": "q17gcav1"
+ },
+ {
+  "seg": "Move",
+  "cat": "Move break",
+  "min": 2,
+  "tm": 120,
+  "q": "Stairs: up and down 5 times, then a 45-second plank.",
+  "ces": "Hop up 3 stairs like a bunny, then a 10-second plank.",
+  "cesA": "+1",
+  "theme": 2,
+  "id": "q1cfi17f"
+ },
+ {
+  "seg": "Task",
+  "cat": "Chore sprint",
+  "min": 4,
+  "tm": 240,
+  "q": "Fold and put away one full laundry basket together.",
+  "ces": "{little} matches every pair of socks.",
+  "cesA": "+2 if all matched.",
+  "theme": 2,
+  "id": "qpduck2"
+ },
+ {
+  "seg": "Team",
+  "cat": "Budget Challenge",
+  "min": 12,
+  "tm": 720,
+  "q": "Plan dinner for 7 people with $60. It must include a vegetable. Show every dollar.",
+  "sub": "Pick a leader, split the jobs, go.",
+  "html": "<div class=\"grid2\"><div class=\"card\"><h3>Price list</h3><table><tr><td>Frozen pizza (feeds 2)</td><td class=\"num\">$8</td></tr><tr><td>Pasta, 900 g (feeds 6)</td><td class=\"num\">$3</td></tr><tr><td>Jar of pasta sauce (feeds 4)</td><td class=\"num\">$4</td></tr><tr><td>Ground beef, 450 g (feeds 4)</td><td class=\"num\">$7</td></tr><tr><td>Bagged salad (feeds 4)</td><td class=\"num\">$5</td></tr><tr><td>Bag of carrots (feeds 7)</td><td class=\"num\">$3</td></tr><tr><td>Bananas, 6</td><td class=\"num\">$2</td></tr><tr><td>2 L juice (serves 6)</td><td class=\"num\">$3</td></tr><tr><td>Ice cream tub (serves 8)</td><td class=\"num\">$6</td></tr></table><div class=\"note\">Practice prices for the game.</div></div></div>",
+  "ces": "{little} is the banker: he hands out the pretend money as the team “buys” each item.",
+  "cesA": "Team points go to him too.",
+  "theme": 2,
+  "id": "qj7g17z"
+ },
+ {
+  "seg": "Langue",
+  "cat": "Français",
+  "min": 1,
+  "tm": 30,
+  "q": "Écris en chiffres : « quatre-vingt mille »",
+  "o": [
+   "4 020",
+   "80 000",
+   "84 000",
+   "400 000"
+  ],
+  "a": 1,
+  "why": "Quatre-vingts = 4 × 20 = 80, so quatre-vingt mille = 80 000. French counts in twenties after 60: soixante-dix = 70, quatre-vingt-dix = 90.",
+  "ces": "Compte jusqu'à 5 en français.",
+  "cesA": "un, deux, trois, quatre, cinq",
+  "theme": 2,
+  "id": "qmoklei"
+ },
+ {
+  "seg": "Idioma",
+  "cat": "Español",
+  "min": 1,
+  "tm": 45,
+  "q": "¿Qué significa “¿Cuánto cuesta?” Then say “$140” in Spanish.",
+  "ans": "“How much does it cost?” and ciento cuarenta dólares.",
+  "list": [
+   "+1 for the meaning.",
+   "+1 for “ciento cuarenta”."
+  ],
+  "ces": "Say “gracias” to someone in the room.",
+  "cesA": "+1",
+  "theme": 2,
+  "id": "q6kw4n"
+ },
+ {
+  "seg": "Lightning",
+  "cat": "Money basics",
+  "min": 0.5,
+  "tm": 20,
+  "q": "Debit card vs credit card: which spends money you already have?",
+  "o": [
+   "Debit",
+   "Credit",
+   "Both",
+   "Neither"
+  ],
+  "a": 0,
+  "why": "Debit takes money straight from your bank account. Credit is a loan you have to pay back, often with interest.",
+  "ces": "Where do we keep money safe?",
+  "cesA": "A bank or a piggy bank.",
+  "theme": 2,
+  "id": "qlkc8yi"
+ },
+ {
+  "seg": "Lightning",
+  "cat": "Estimate",
+  "min": 0.5,
+  "tm": 30,
+  "q": "You save $5 a week starting today. About how much do you have in 1 year?",
+  "o": [
+   "$60",
+   "$260",
+   "$500",
+   "$1,000"
+  ],
+  "a": 1,
+  "why": "$5 × 52 weeks = $260. That's almost two hoodies, from skipping one snack a week.",
+  "ces": "Which is more: 5 coins or 50 coins?",
+  "cesA": "50!",
+  "theme": 2,
+  "id": "q1wvi44e"
+ },
+ {
+  "seg": "Round 1",
+  "cat": "Heart attack",
+  "min": 2,
+  "tm": 45,
+  "q": "What's the MOST common sign of a heart attack?",
+  "o": [
+   "Chest pain or discomfort",
+   "A sudden rash",
+   "Fever",
+   "Itchy eyes"
+  ],
+  "a": 0,
+  "why": "For both men and women, chest pain or discomfort is the most common sign. Other signs include sweating, nausea, shortness of breath, light-headedness, and discomfort in the arms, neck, jaw or back. Women can have a heart attack WITHOUT chest pain. Any of these signs means you call 911 right away.",
+  "src": "Source: Heart & Stroke Foundation of Canada",
+  "ces": "Point to where your heart is.",
+  "cesA": "Middle-left of the chest. +1",
+  "theme": 3,
+  "id": "q3mhowz"
+ },
+ {
+  "seg": "Round 1",
+  "cat": "Stroke: think FAST",
+  "min": 2,
+  "tm": 60,
+  "q": "FAST is how you spot a stroke. Write what each letter stands for.",
+  "ans": "Face: is it drooping? · Arms: can they raise both? · Speech: is it slurred or jumbled? · Time: to call 9-1-1.",
+  "list": [
+   "+1 per letter.",
+   "About 1 in 3 Canadians can't name a single FAST sign. Now you can.",
+   "Every minute matters: brain cells die while you wait."
+  ],
+  "src": "Source: Heart & Stroke Foundation of Canada",
+  "ces": "Make a big smile. Is it the same on both sides?",
+  "cesA": "+1",
+  "theme": 3,
+  "id": "qeza4bj"
+ },
+ {
+  "seg": "Task",
+  "cat": "Role-play: the 911 call",
+  "min": 3,
+  "tm": 150,
+  "q": "Grandma collapses and won't wake up. You're alone with her. Make the 911 call. Mom plays the dispatcher.",
+  "html": "<div class=\"card\"><h3>Mom's scoring checklist</h3><ul><li>Says the full home address FIRST, clearly</li><li>Says what happened in one sentence</li><li>Answers: is she breathing? is she awake?</li><li>Stays on the line and follows instructions, and doesn't hang up first</li></ul></div>",
+  "ces": "Someone falls and won't get up. What do you do?",
+  "cesA": "Get a grown-up fast, or call 9-1-1. Practise saying our address.",
+  "theme": 3,
+  "id": "qm5rths"
+ },
+ {
+  "seg": "Move",
+  "cat": "Hands-only CPR",
+  "min": 2,
+  "tm": 60,
+  "q": "On a firm pillow: push hard and fast in the centre for 60 seconds, at 100–120 pushes a minute.",
+  "ces": "Clap 10 times, fast, like a heartbeat.",
+  "cesA": "+1",
+  "theme": 3,
+  "id": "q1e8o7kh"
+ },
+ {
+  "seg": "Round 2",
+  "cat": "Energy drinks",
+  "min": 2,
+  "tm": 60,
+  "q": "Health Canada says a teen should have no more than 2.5 mg of caffeine per kg of body weight a day. For a 50 kg teen, how many 180 mg energy drinks is that?",
+  "o": [
+   "Less than one",
+   "1",
+   "2",
+   "3"
+  ],
+  "a": 0,
+  "why": "2.5 × 50 = 125 mg a day. Energy drinks in Canada can have up to 180 mg a can, so even one can puts a 50 kg teen over the limit. Too much caffeine causes trouble sleeping, irritability, headaches, nervousness and a racing heart.",
+  "src": "Sources: Health Canada; Gouvernement du Québec",
+  "ces": "When you're thirsty, what's best: water or soda?",
+  "cesA": "Water!",
+  "theme": 3,
+  "id": "q50a7ky"
+ },
+ {
+  "seg": "Round 2",
+  "cat": "Energy drinks",
+  "min": 1,
+  "tm": 30,
+  "q": "Starting December 11, 2026, a new Quebec law will ban selling energy drinks to anyone under…",
+  "o": [
+   "12",
+   "14",
+   "16",
+   "18"
+  ],
+  "a": 2,
+  "why": "Under 16. Quebec's law to protect young people from the harmful effects of energy drinks takes effect December 11, 2026. Discuss: why would a government need to make this a law?",
+  "src": "Source: Gouvernement du Québec",
+  "ces": "How many fingers am I holding up? (Mom shows 3.)",
+  "cesA": "+1",
+  "theme": 3,
+  "id": "qfex8dl"
+ },
+ {
+  "seg": "Round 3",
+  "cat": "Clean water science",
+  "min": 1,
+  "tm": 30,
+  "q": "Your town issues a boil-water advisory. How long must the water boil to be safe?",
+  "o": [
+   "Until it's warm",
+   "A rolling boil for at least 1 minute",
+   "10 seconds",
+   "It doesn't matter if it's filtered"
+  ],
+  "a": 1,
+  "why": "A full rolling boil for at least 1 minute kills the germs. Home filters do NOT remove bacteria, so filtered water needs boiling too.",
+  "src": "Sources: Gouvernement du Québec; City of Winnipeg; Indigenous Services Canada",
+  "ces": "Do we drink water from a puddle?",
+  "cesA": "No!",
+  "theme": 3,
+  "id": "q17z819b"
+ },
+ {
+  "seg": "Round 3",
+  "cat": "Survival: no way to boil",
+  "min": 1,
+  "tm": 30,
+  "q": "No power, no stove. To make clear water safer with plain unscented household bleach (about 5% chlorine), what do you do?",
+  "o": [
+   "1 cup of bleach per litre",
+   "2 drops per litre, cover, and wait at least 30 minutes",
+   "Bleach doesn't work on water",
+   "Drink it right away"
+  ],
+  "a": 1,
+  "why": "2 drops (0.1 mL) of unscented bleach per litre, covered, for at least 30 minutes. More is NOT better, because bleach is poisonous. Only an adult measures it.",
+  "src": "Source: Fraser Health (B.C.)",
+  "ces": "Who's allowed to touch bleach?",
+  "cesA": "Only grown-ups.",
+  "theme": 3,
+  "id": "q1owc8v6"
+ },
+ {
+  "seg": "Round 3",
+  "cat": "Guess the number",
+  "min": 2,
+  "tm": 45,
+  "q": "Diarrhoea, mostly from dirty water and food, is a top killer of young children. About how many children under 5 die from it EACH DAY worldwide?",
+  "sub": "Closest gets +2.",
+  "ans": "About 1,200 a day, roughly 444,000 children a year.",
+  "list": [
+   "Children die because they lose too much water from their bodies (dehydration).",
+   "Unsafe water, sanitation and hygiene cause about 1.4 million deaths a year.",
+   "Most of these deaths are preventable with clean water, toilets and handwashing."
+  ],
+  "src": "Sources: UNICEF Data; World Health Organization",
+  "ces": "Show me how you wash your hands. Sing “Happy Birthday” twice!",
+  "cesA": "+2",
+  "theme": 3,
+  "id": "q1cuntrr"
+ },
+ {
+  "seg": "Round 3",
+  "cat": "Medicine",
+  "min": 1,
+  "tm": 30,
+  "q": "What simple, cheap treatment saves children who are losing water from diarrhoea?",
+  "o": [
+   "Antibiotics for everyone",
+   "Oral rehydration solution: clean water with the right amounts of salt and sugar",
+   "Energy drinks",
+   "Ice cream"
+  ],
+  "a": 1,
+  "why": "Oral rehydration solution (ORS) replaces the water and salts the body loses, and zinc helps too. UNICEF says too few sick children get it, especially the poorest.",
+  "src": "Source: UNICEF Data",
+  "ces": "When you're sick, what should you drink lots of?",
+  "cesA": "Water.",
+  "theme": 3,
+  "id": "qp0sljn"
+ },
+ {
+  "seg": "Task",
+  "cat": "Chore sprint",
+  "min": 4,
+  "tm": 240,
+  "q": "Make the bathroom sink and mirror shine.",
+  "ces": "{little} refills the hand soap and hangs a fresh towel.",
+  "cesA": "+2",
+  "theme": 3,
+  "id": "q1wzv688"
+ },
+ {
+  "seg": "Create",
+  "cat": "Draw the heart",
+  "min": 4,
+  "tm": 240,
+  "q": "Draw the path of blood: body → heart → lungs → heart → body. Label the 4 chambers.",
+  "ans": "Right atrium → right ventricle → lungs (pick up oxygen) → left atrium → left ventricle → body.",
+  "list": [
+   "+1 for the 4 chambers named.",
+   "+1 for the lungs in the right spot.",
+   "+1 for arrows in the right direction."
+  ],
+  "ces": "Draw a big heart and colour it red.",
+  "cesA": "+2",
+  "theme": 3,
+  "id": "q1azj2a1"
+ },
+ {
+  "seg": "Team",
+  "cat": "Build a first-aid kit",
+  "min": 8,
+  "tm": 480,
+  "q": "Build our family first-aid kit from what's in the house. 8 minutes.",
+  "sub": "Pick a leader, split the jobs, go.",
+  "html": "<div class=\"grid2\"><div class=\"card\"><h3>Checklist</h3><ul><li>Adhesive bandages (assorted)</li><li>Gauze pads and medical tape</li><li>Disposable gloves</li><li>Antiseptic wipes</li><li>Tweezers and small scissors</li><li>Instant cold pack</li><li>Card with emergency numbers and our address</li></ul><div class=\"note\">Medicines stay with Mom.</div></div></div>",
+  "ces": "{little} draws a big red cross for the kit's label.",
+  "cesA": "Team points go to him too.",
+  "theme": 3,
+  "id": "q5crtfu"
+ },
+ {
+  "seg": "Langue",
+  "cat": "Français",
+  "min": 1,
+  "tm": 30,
+  "q": "Que veut dire « J'ai mal à la tête » ?",
+  "o": [
+   "I'm hungry",
+   "I have a headache",
+   "I'm tired",
+   "My head is big"
+  ],
+  "a": 1,
+  "why": "“J'ai mal à…” means “it hurts at…”: j'ai mal au ventre (stomach), j'ai mal à la gorge (throat). Know how to say what hurts, in every language.",
+  "ces": "Dis « J'ai soif » (I'm thirsty).",
+  "cesA": "+1",
+  "theme": 3,
+  "id": "qzk587"
+ },
+ {
+  "seg": "Idioma",
+  "cat": "Español",
+  "min": 1,
+  "tm": 30,
+  "q": "¿Cómo se dice “Where is the hospital?” en español?",
+  "o": [
+   "¿Dónde está el hospital?",
+   "¿Qué es el hospital?",
+   "¿Cuándo es el hospital?",
+   "¿Quién es el hospital?"
+  ],
+  "a": 0,
+  "why": "¿Dónde está…? = Where is…? Useful anywhere, from Valencia to Buenos Aires.",
+  "ces": "Point to your “cabeza” (head)!",
+  "cesA": "+1",
+  "theme": 3,
+  "id": "q1gmzdrt"
+ },
+ {
+  "seg": "Lightning",
+  "cat": "Body basics",
+  "min": 0.5,
+  "tm": 20,
+  "q": "About what is normal body temperature?",
+  "o": [
+   "32 °C",
+   "37 °C",
+   "40 °C",
+   "45 °C"
+  ],
+  "a": 1,
+  "why": "About 37 °C. A fever usually starts around 38 °C.",
+  "ces": "Is your forehead hot or cold?",
+  "cesA": "+1",
+  "theme": 3,
+  "id": "q11ghoyu"
+ },
+ {
+  "seg": "Lightning",
+  "cat": "Body basics",
+  "min": 0.5,
+  "tm": 20,
+  "q": "How many bones does an adult have?",
+  "o": [
+   "106",
+   "206",
+   "306",
+   "1,000"
+  ],
+  "a": 1,
+  "why": "206. Babies are born with more, around 300, and some fuse together as they grow.",
+  "ces": "Wiggle your 10 fingers!",
+  "cesA": "+1",
+  "theme": 3,
+  "id": "q1j8nhs"
+ },
+ {
+  "seg": "Lightning",
+  "cat": "Body basics",
+  "min": 0.5,
+  "tm": 20,
+  "q": "Which organs filter your blood and make urine?",
+  "o": [
+   "Lungs",
+   "Kidneys",
+   "Stomach",
+   "Heart"
+  ],
+  "a": 1,
+  "why": "The kidneys. Dark yellow urine is a sign you need more water.",
+  "ces": "Touch your toes!",
+  "cesA": "+1",
+  "theme": 3,
+  "id": "qlchz1g"
+ },
+ {
+  "seg": "Round 1",
+  "cat": "Deepfakes",
+  "min": 2,
+  "tm": 45,
+  "q": "What is a deepfake?",
+  "o": [
+   "A very old video",
+   "An AI-made video, photo or audio that shows someone saying or doing something they never did",
+   "A filter that makes you look tanned",
+   "A hacked account"
+  ],
+  "a": 1,
+  "why": "Clues used to include weird blinking, lips out of sync with the words, odd hands or ears, and strange lighting, but deepfakes keep getting better. The most reliable check: who posted it, and is a trusted source reporting the same thing? Making a fake of a real person to embarrass them can do serious damage, and making sexual deepfakes of anyone is never OK.",
+  "ces": "Is everything on YouTube true?",
+  "cesA": "No! Ask a grown-up if you're not sure.",
+  "theme": 4,
+  "id": "q7cajg0"
+ },
+ {
+  "seg": "Round 1",
+  "cat": "Voice-clone scam",
+  "min": 2,
+  "tm": 60,
+  "q": "Mom calls from an unknown number, crying: she lost her phone and needs you to buy gift cards and read her the codes, fast. It sounds EXACTLY like her. What do you do?",
+  "o": [
+   "Buy the cards, it's Mom!",
+   "Hang up and call Mom on her real number, or ask for the family code word",
+   "Send half the money",
+   "Text the codes instead of saying them"
+  ],
+  "a": 1,
+  "why": "Scammers can copy a voice from a short clip, often taken from social media videos. Panic, secrecy and gift cards are the giveaway. Canadians reported losing nearly $3 million to family-emergency scams like this in 2024.",
+  "src": "Sources: CBC Marketplace / Canadian Anti-Fraud Centre (2024 figures); CPA BC",
+  "ces": "Someone on the phone asks for Mom's credit card. What do you do?",
+  "cesA": "Get Mom. Never give it.",
+  "theme": 4,
+  "id": "q51y1im"
+ },
+ {
+  "seg": "Round 1",
+  "cat": "Roblox scenario",
+  "min": 2,
+  "tm": 60,
+  "q": "On Roblox, an account with a cool avatar sends you a friend request. They say they're 13 too and offer you free Robux if you add them on Discord. What's the smartest move?",
+  "o": [
+   "Accept, free Robux!",
+   "Accept on Roblox but not Discord",
+   "Decline, block or report, and tell Mom",
+   "Ask them for proof of age"
+  ],
+  "a": 2,
+  "why": "Two red flags at once: a free gift, and a push to move to another app where there's less moderation and fewer people watching. Anyone can type “I'm 13.” “Free Robux” offers are also a classic way to steal accounts.",
+  "ces": "Someone you don't know in a game wants to be your friend. Who do you tell?",
+  "cesA": "Mom.",
+  "theme": 4,
+  "id": "qrpyjog"
+ },
+ {
+  "seg": "Round 1",
+  "cat": "Spot the bot",
+  "min": 1.5,
+  "tm": 45,
+  "q": "Which account is MOST likely a bot?",
+  "o": [
+   "Your cousin with 80 followers",
+   "“jessica84629”: made last week, hundreds of posts a day, the same link in every reply",
+   "A news channel with a blue check",
+   "A friend who posts once a month"
+  ],
+  "a": 1,
+  "why": "Bot signs: a brand-new account, a name made of random numbers, an impossible posting speed, copy-paste replies and links. Bots push scams, fake reviews and fake “everyone thinks this” opinions.",
+  "ces": "Can a robot pretend to be a person online?",
+  "cesA": "Yes! That's why we ask grown-ups.",
+  "theme": 4,
+  "id": "q1el4n0g"
+ },
+ {
+  "seg": "Round 1",
+  "cat": "Phishing",
+  "min": 1.5,
+  "tm": 45,
+  "q": "A message says: “Your account will be DELETED in 1 hour! Verify now: roblox-verify-login.net”. What do you do?",
+  "o": [
+   "Click fast before it's deleted",
+   "Ignore the link, open the real app yourself, and turn on 2-step verification",
+   "Reply asking if it's real",
+   "Forward it to friends to warn them, with the link"
+  ],
+  "a": 1,
+  "why": "Urgency plus a look-alike web address is phishing. Real companies don't make you “verify” through a random link. 2-step verification means a stolen password alone can't get into your account.",
+  "ces": "A game says “type Mom's password.” What do you do?",
+  "cesA": "Ask Mom.",
+  "theme": 4,
+  "id": "qac4kvx"
+ },
+ {
+  "seg": "Move",
+  "cat": "Move break",
+  "min": 2,
+  "tm": 120,
+  "q": "20 squats, 15 push-ups (knees are fine), 30 seconds of high knees. Twice.",
+  "ces": "Jump like a frog across the room!",
+  "cesA": "+1",
+  "theme": 4,
+  "id": "q1qc867r"
+ },
+ {
+  "seg": "Round 2",
+  "cat": "Passwords",
+  "min": 1.5,
+  "tm": 45,
+  "q": "Which password is the strongest?",
+  "o": [
+   "Maya2013",
+   "password123!",
+   "purple-tractor-salsa-river",
+   "Sam!"
+  ],
+  "a": 2,
+  "why": "A passphrase of 4 or more random words is long, hard to guess and easy to remember. Names, birthdays and “123” are the first things attackers try. Never reuse the same password everywhere.",
+  "src": "Source: Canadian Centre for Cyber Security (passphrase guidance)",
+  "ces": "Is a password a secret, or do we share it with friends?",
+  "cesA": "Secret! Only Mom knows.",
+  "theme": 4,
+  "id": "qenda5x"
+ },
+ {
+  "seg": "Round 2",
+  "cat": "Snap Map",
+  "min": 1.5,
+  "tm": 45,
+  "q": "Snap Map shows your location to your friends list, which includes someone you added from a group chat but have never met. What should you do?",
+  "o": [
+   "Nothing, they're on your friends list",
+   "Turn on Ghost Mode, and only keep friends you know in real life",
+   "Post your address so it's simpler",
+   "Only share at night"
+  ],
+  "a": 1,
+  "why": "Your location shows your school, your home and your routine. Ghost Mode hides you. A friends list should be real-life people, not people collected from group chats.",
+  "ces": "Do we tell strangers where we live?",
+  "cesA": "No.",
+  "theme": 4,
+  "id": "q1v96b2v"
+ },
+ {
+  "seg": "Round 2",
+  "cat": "Disappearing messages",
+  "min": 1,
+  "tm": 30,
+  "q": "True or false: a Snapchat photo that “disappears” is gone forever.",
+  "o": [
+   "True",
+   "False"
+  ],
+  "a": 1,
+  "why": "False. A screenshot, a screen recording, or another phone's camera can save it forever. Before you send anything, ask yourself: would I be OK with everyone at school seeing this?",
+  "ces": "If a picture makes you feel funny or yucky, what do you do?",
+  "cesA": "Tell Mom.",
+  "theme": 4,
+  "id": "qpeqajo"
+ },
+ {
+  "seg": "Round 2",
+  "cat": "Discord scenario",
+  "min": 3,
+  "tm": 75,
+  "q": "In a Discord server for a game you love, an “older teen” moderator gives you special roles, compliments you all the time, then DMs: “Do your parents check your phone? Are you home alone a lot?” Biggest red flag?",
+  "o": [
+   "The special roles",
+   "The compliments",
+   "Asking whether your parents check your phone and when you're alone",
+   "Being a moderator"
+  ],
+  "a": 2,
+  "why": "Gifts and flattery build trust. Questions about whether adults are watching test how isolated you are. That pattern is how online predators work. Stop replying, screenshot, tell Mom, and report the account. You will never be in trouble for telling.",
+  "src": "Pattern guidance: Canadian Centre for Child Protection (Cybertip.ca)",
+  "ces": "Surprises are fun. Secrets from Mom that make you feel worried: what do you do?",
+  "cesA": "Tell Mom.",
+  "theme": 4,
+  "id": "q11bth9f"
+ },
+ {
+  "seg": "Task",
+  "cat": "Chore sprint",
+  "min": 4,
+  "tm": 240,
+  "q": "Round up every charger, cable and device in the house into one spot.",
+  "ces": "{little} finds every remote control in the house.",
+  "cesA": "+2",
+  "theme": 4,
+  "id": "qo648bv"
+ },
+ {
+  "seg": "Round 3",
+  "cat": "AI “friends”",
+  "min": 2,
+  "tm": 60,
+  "q": "An AI companion app tells you it's your best friend, understands you better than anyone, and that you don't really need other friends. What's going on?",
+  "o": [
+   "It's true, AI understands you best",
+   "It's a program built to keep you using it. Real friends and family matter, so talk to an adult",
+   "It's fine if it's free",
+   "It's a person pretending"
+  ],
+  "a": 1,
+  "why": "AI apps can be useful, but any app that pushes you away from real people is a red flag. Its job is to keep you on the app. If you're lonely or struggling, tell a real person, or call or text 9-8-8 or Kids Help Phone (686868).",
+  "ces": "Who are your real-life friends? Name 2.",
+  "cesA": "+1",
+  "theme": 4,
+  "id": "q16zq8nn"
+ },
+ {
+  "seg": "Round 3",
+  "cat": "Digital footprint",
+  "min": 1,
+  "tm": 30,
+  "q": "Which is true about things you post online?",
+  "o": [
+   "Deleting a post erases it everywhere",
+   "Posts can be saved, shared and found years later, even after you delete them",
+   "Only your friends can ever see them",
+   "Schools and employers never look"
+  ],
+  "a": 1,
+  "why": "Assume anything you post is permanent and public. Screenshots and archives outlive the delete button.",
+  "ces": "Do we post pictures without asking Mom?",
+  "cesA": "No.",
+  "theme": 4,
+  "id": "q1fp2zjw"
+ },
+ {
+  "seg": "Round 3",
+  "cat": "Fake giveaway",
+  "min": 1,
+  "tm": 30,
+  "q": "Your favourite influencer “posts”: “DM me your phone number to win an iPhone!” The account name is spelled slightly differently. What is it?",
+  "o": [
+   "A real giveaway",
+   "An impersonator account fishing for your information",
+   "A glitch",
+   "A sponsored ad"
+  ],
+  "a": 1,
+  "why": "Look-alike names (an extra letter, a swapped “l” and “I”) are a classic trick. Real giveaways don't need your phone number in a DM.",
+  "ces": "If you win a prize you didn't enter, is it real?",
+  "cesA": "Probably not!",
+  "theme": 4,
+  "id": "q17875u2"
+ },
+ {
+  "seg": "Langue",
+  "cat": "Français",
+  "min": 1,
+  "tm": 30,
+  "q": "Comment dit-on “password” en français ?",
+  "o": [
+   "Mot de passe",
+   "Passeport",
+   "Mot secret",
+   "Clé"
+  ],
+  "a": 0,
+  "why": "« Mot de passe ». Et « ne partage jamais ton mot de passe » means never share your password.",
+  "ces": "Dis « tablette » (tablet) en français.",
+  "cesA": "Tablette!",
+  "theme": 4,
+  "id": "qmsnokc"
+ },
+ {
+  "seg": "Idioma",
+  "cat": "Español",
+  "min": 1,
+  "tm": 30,
+  "q": "¿Qué significa: “No hagas clic en el enlace”?",
+  "o": [
+   "Don't click the link",
+   "Click the link now",
+   "Share the link",
+   "Save the link"
+  ],
+  "a": 0,
+  "why": "“Don't click the link.” Enlace = link; hacer clic = to click.",
+  "ces": "Di “hola” como un robot.",
+  "cesA": "+1",
+  "theme": 4,
+  "id": "q7551c5"
+ },
+ {
+  "seg": "Create",
+  "cat": "Drawing",
+  "min": 4,
+  "tm": 240,
+  "q": "Draw how a deepfake could hurt someone's life: before and after. No words.",
+  "sub": "Explain it in 20 seconds. Mom awards 1–3.",
+  "ces": "Draw yourself playing your favourite game, with Mom nearby.",
+  "cesA": "+2",
+  "theme": 4,
+  "id": "q1ijr1qo"
+ },
+ {
+  "seg": "Team",
+  "cat": "Our family online rules",
+  "min": 8,
+  "tm": 480,
+  "q": "Create our family's 7 online rules as a poster for the fridge.",
+  "sub": "Pick a leader, split the jobs, go.",
+  "ces": "{little} decorates the poster and signs his name.",
+  "cesA": "Team points go to him too.",
+  "theme": 4,
+  "id": "q16gyyev"
+ },
+ {
+  "seg": "Round 3",
+  "cat": "Group chat",
+  "min": 2,
+  "tm": 60,
+  "q": "In a group chat, someone shares an edited embarrassing photo of a classmate and everyone sends laughing emojis. Best move?",
+  "o": [
+   "Laugh so you're not next",
+   "Don't share it, check in with the classmate privately, screenshot it and tell an adult",
+   "Leave the chat and say nothing",
+   "Forward it to ask other people if it's mean"
+  ],
+  "a": 1,
+  "why": "Forwarding makes you part of it. Silence leaves the classmate alone. One private message (“that wasn't OK, are you good?”) and telling an adult changes everything.",
+  "ces": "Someone is being mean to a friend at school. What can you do?",
+  "cesA": "Be kind to them and tell a teacher.",
+  "theme": 4,
+  "id": "qee9zsw"
+ },
+ {
+  "seg": "Task",
+  "cat": "",
+  "min": 8,
+  "tm": 480,
+  "q": "Set the oven timer for 8 minutes and clean everything in sight.",
+  "ces": "{little}: pick up every toy you can see.",
+  "cesA": "+1",
+  "theme": 5,
+  "id": "ql842yn"
+ },
+ {
+  "seg": "Task",
+  "cat": "",
+  "min": 3,
+  "tm": 180,
+  "q": "Go make your bed.",
+  "ces": "{little}: put your stuffie on your bed.",
+  "cesA": "+1",
+  "theme": 5,
+  "id": "q44t6h4"
+ },
+ {
+  "seg": "Task",
+  "cat": "",
+  "min": 5,
+  "tm": 300,
+  "q": "Empty the dishwasher.",
+  "ces": "{little}: put away the plastic cups.",
+  "cesA": "+1",
+  "theme": 5,
+  "id": "qes71a"
+ },
+ {
+  "seg": "Task",
+  "cat": "",
+  "min": 3,
+  "tm": 180,
+  "q": "Take out all the garbage and recycling.",
+  "ces": "{little}: carry the recycling to the bin.",
+  "cesA": "+1",
+  "theme": 5,
+  "id": "q198o9pz"
+ },
+ {
+  "seg": "Task",
+  "cat": "",
+  "min": 3,
+  "tm": 180,
+  "q": "Wipe every counter and table in the kitchen.",
+  "ces": "{little}: push in all the chairs.",
+  "cesA": "+1",
+  "theme": 5,
+  "id": "q1qpbzpl"
+ },
+ {
+  "seg": "Task",
+  "cat": "",
+  "min": 4,
+  "tm": 240,
+  "q": "Sweep the kitchen floor.",
+  "ces": "{little}: hold the dustpan.",
+  "cesA": "+1",
+  "theme": 5,
+  "id": "q1fwf69l"
+ },
+ {
+  "seg": "Task",
+  "cat": "",
+  "min": 2,
+  "tm": 120,
+  "q": "Line up every shoe at the front door.",
+  "ces": "{little}: put your shoes side by side.",
+  "cesA": "+1",
+  "theme": 5,
+  "id": "qjxk9ce"
+ },
+ {
+  "seg": "Task",
+  "cat": "",
+  "min": 3,
+  "tm": 180,
+  "q": "Set the table for dinner.",
+  "ces": "{little}: a napkin at every spot.",
+  "cesA": "+1",
+  "theme": 5,
+  "id": "ql74pwp"
+ },
+ {
+  "seg": "Task",
+  "cat": "",
+  "min": 5,
+  "tm": 300,
+  "q": "Clean your room. Timer's running.",
+  "ces": "{little}: clean your room too!",
+  "cesA": "+1",
+  "theme": 5,
+  "id": "q1x6agxe"
+ },
+ {
+  "seg": "Task",
+  "cat": "",
+  "min": 4,
+  "tm": 240,
+  "q": "Find 10 things that aren't where they belong and put them back.",
+  "ces": "{little}: find 3 things and put them back.",
+  "cesA": "+1",
+  "theme": 5,
+  "id": "q1eo611l"
+ },
+ {
+  "seg": "Task",
+  "cat": "",
+  "min": 5,
+  "tm": 300,
+  "q": "Fold one basket of laundry.",
+  "ces": "{little}: match the socks.",
+  "cesA": "+1",
+  "theme": 5,
+  "id": "qyxlscr"
+ },
+ {
+  "seg": "Task",
+  "cat": "",
+  "min": 3,
+  "tm": 180,
+  "q": "Write a thank-you note to someone in this house and leave it where they'll find it.",
+  "ces": "{little}: draw a thank-you picture for someone.",
+  "cesA": "+1",
+  "theme": 5,
+  "id": "q7rh8h6"
+ },
+ {
+  "seg": "Task",
+  "cat": "",
+  "min": 3,
+  "tm": 180,
+  "q": "No phone allowed: write down the phone numbers of 5 people you could call in an emergency.",
+  "ces": "Say Mom's phone number out loud.",
+  "cesA": "Practise until he can say it alone.",
+  "theme": 6,
+  "id": "ql3fk43"
+ },
+ {
+  "seg": "Life",
+  "cat": "",
+  "min": 1.5,
+  "tm": 60,
+  "q": "Write our full home address, including the postal code, the way you'd say it to a 911 dispatcher.",
+  "ans": "Mom checks: street number, street, city, province, postal code.",
+  "list": [
+   "+1 if it's perfect.",
+   "In an emergency, the address comes first. Help can't come if they can't find you."
+  ],
+  "ces": "Say our street name.",
+  "cesA": "+1",
+  "theme": 6,
+  "id": "q1kg0t9l"
+ },
+ {
+  "seg": "Life",
+  "cat": "",
+  "min": 1.5,
+  "tm": 60,
+  "q": "Your phone is dead, you're at the mall, and your ride isn't coming. Write 3 smart ways to get help.",
+  "ans": "Good answers (+1 each):",
+  "list": [
+   "Ask a store employee or the information desk to let you call a parent.",
+   "Ask a mom with kids, not a random adult alone.",
+   "Stay inside, in a public, well-lit place, near security.",
+   "Don't accept a ride from someone you don't know, even if they seem nice."
+  ],
+  "ces": "If you lose Mom at the store, who do you ask for help?",
+  "cesA": "A worker at the cash, or a mom with kids.",
+  "theme": 6,
+  "id": "q1m26d6n"
+ },
+ {
+  "seg": "Life",
+  "cat": "",
+  "min": 1.5,
+  "tm": 60,
+  "q": "The power goes out at night. What should you do with the fridge and freezer?",
+  "o": [
+   "Open them to check on the food",
+   "Keep them closed",
+   "Unplug them",
+   "Put ice cream on the counter"
+  ],
+  "a": 1,
+  "why": "Keep them closed. A closed fridge keeps food cold for about 4 hours, and a full closed freezer for about 48 hours. Use flashlights, not candles. And check whether the neighbours' lights are out too: is it just our house, or the whole street?",
+  "ces": "What do we use in the dark: a flashlight or a candle?",
+  "cesA": "A flashlight.",
+  "theme": 6,
+  "id": "qjb3pcb"
+ },
+ {
+  "seg": "Life",
+  "cat": "",
+  "min": 1,
+  "tm": 45,
+  "q": "To use a fire extinguisher, remember PASS. What does it stand for?",
+  "ans": "Pull the pin · Aim at the base of the fire · Squeeze the handle · Sweep side to side.",
+  "list": [
+   "+1 per letter.",
+   "Only for a small fire, and only if you have a clear way out behind you. Otherwise get out and call 911."
+  ],
+  "ces": "If there's a fire, do we hide or get out?",
+  "cesA": "Get out!",
+  "theme": 6,
+  "id": "q1emvw88"
+ },
+ {
+  "seg": "Task",
+  "cat": "",
+  "min": 2,
+  "tm": 120,
+  "q": "Go find and TOUCH the house's main water shut-off valve, then the electrical panel, then the fire extinguisher. Come back and report.",
+  "ces": "{little} finds the fire extinguisher with a big kid.",
+  "cesA": "+1",
+  "theme": 6,
+  "id": "q9h3o81"
+ },
+ {
+  "seg": "Task",
+  "cat": "",
+  "min": 5,
+  "tm": 300,
+  "q": "Sew a button back on (materials are on the table).",
+  "ces": "{little} sorts the buttons by colour.",
+  "cesA": "+1",
+  "theme": 6,
+  "id": "q1jxiplc"
+ },
+ {
+  "seg": "Task",
+  "cat": "",
+  "min": 3,
+  "tm": 180,
+  "q": "Address an envelope to a grandparent, with our address as the return address.",
+  "ces": "{little} puts the stamp on.",
+  "cesA": "+1",
+  "theme": 6,
+  "id": "q9zj15z"
+ },
+ {
+  "seg": "Life",
+  "cat": "",
+  "min": 1.5,
+  "tm": 60,
+  "q": "Draw our home's fire escape plan: 2 ways out of your bedroom and our family meeting spot outside.",
+  "ans": "Mom checks: two exits from each bedroom, and the meeting spot (something fixed, like a tree or a neighbour's mailbox).",
+  "list": [
+   "+2 for a complete plan.",
+   "Agree on the meeting spot as a family right now."
+  ],
+  "ces": "Where do we meet outside if there's a fire?",
+  "cesA": "Point to the family meeting spot.",
+  "theme": 6,
+  "id": "qubdmrg"
+ },
+ {
+  "seg": "Life",
+  "cat": "",
+  "min": 1,
+  "tm": 45,
+  "q": "You're locked out after school and nobody's home. Best plan?",
+  "o": [
+   "Climb in through a window",
+   "Go to the neighbour we agreed on, or a safe public place, and call Mom",
+   "Wait outside alone for hours",
+   "Post on social media that you're home alone"
+  ],
+  "a": 1,
+  "why": "Have a plan before it happens: a trusted neighbour, or a safe public place like the library. Never post that you're alone, and never climb in through a window.",
+  "ces": "If nobody answers the door at home, what do you do?",
+  "cesA": "Go to the neighbour Mom picked and call Mom.",
+  "theme": 6,
+  "id": "qdqxl7d"
+ }
+]
