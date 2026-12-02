@@ -3811,5 +3811,809 @@
   "id": "q1e0f35d9",
   "seg": "Q",
   "lesson": "q80161961"
+ },
+ {
+  "cat": "school",
+  "profile": "A",
+  "learn": true,
+  "series": "school-A",
+  "step": 1,
+  "q": "Lesson: Rome's three regimes",
+  "points": [
+   "Rome had three political regimes, in this order: MONARCHY (kings) → REPUBLIC (from −509) → EMPIRE.",
+   "From a single city-state (cité-État), Rome conquered territories and turned them into provinces, and that built an empire.",
+   "The Empire lasted from −27 (the first emperor) to 476. That's 503 years.",
+   "At its biggest, it stretched from England to Mesopotamia, across Europe, North Africa and Asia, all around the Mediterranean.",
+   "Trick fact: Julius Caesar was NEVER an emperor."
+  ],
+  "tm": 120,
+  "min": 2,
+  "src": "Source: Sec 1 history workbook, ch. 4 “La romanisation” (Éditions CEC, 2020)",
+  "id": "q11896c0",
+  "seg": "Learn"
+ },
+ {
+  "cat": "school",
+  "profile": "A",
+  "learn": true,
+  "series": "school-A",
+  "step": 2,
+  "q": "Lesson: The emperor and the institutions",
+  "points": [
+   "The emperor had 4 kinds of power: POLITICAL (runs the administration, names governors and senators), MILITARY (commands the army, declares war), JUDICIAL (makes laws, judges conflicts) and RELIGIOUS (controls religion, names priests).",
+   "The SENATE (former magistrates named by the emperor) oversaw Rome's administration and finances, and confirmed each new emperor.",
+   "The MAGISTRATES applied the law in Rome and ran the capital: grain supply and public buildings.",
+   "The ASSEMBLIES of the people (“comices”) confirmed magistrates and approved laws, but they lost real power under the Empire.",
+   "The IMPERIAL COUNCIL advised the emperor. GOVERNORS ran the provinces, collected taxes and applied the laws there."
+  ],
+  "tm": 120,
+  "min": 2,
+  "src": "Source: Sec 1 history workbook, ch. 4 “La romanisation” (Éditions CEC, 2020)",
+  "id": "q5b58e79b",
+  "seg": "Learn"
+ },
+ {
+  "cat": "school",
+  "profile": "A",
+  "learn": true,
+  "series": "school-A",
+  "step": 3,
+  "q": "Lesson: Who was who in Roman society",
+  "points": [
+   "Roman society was very UNEQUAL, shaped like a pyramid.",
+   "Top to bottom: the EMPEROR, the PATRICIANS (rich noble families, who sat in the Senate), the PLEBEIANS (artisans, merchants, peasants), the FREEDMEN (affranchis: former slaves who were freed) and PÉRÉGRINS (free foreigners from conquered provinces), and the SLAVES.",
+   "CITIZENS = patricians + plebeians. Slaves were born to enslaved parents or captured in war.",
+   "The pater familias, the father, had legal authority over his wife, his children and his slaves."
+  ],
+  "tm": 120,
+  "min": 2,
+  "vis": "<svg viewBox=\"0 0 760 240\" width=\"760\" height=\"240\" style=\"max-width:100%;height:auto\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Rubik,Arial,sans-serif\"><polygon points=\"310.0,50 450.0,50 415.0,10 345.0,10\" fill=\"#ff5a36\"/><text x=\"380\" y=\"38\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"#111\">Emperor</text><polygon points=\"250.0,95 510.0,95 475.0,55 285.0,55\" fill=\"#ffe14d\"/><text x=\"380\" y=\"83\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"#111\">Patricians</text><polygon points=\"190.0,140 570.0,140 535.0,100 225.0,100\" fill=\"#f4c430\"/><text x=\"380\" y=\"128\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"#111\">Plebeians</text><polygon points=\"130.0,185 630.0,185 595.0,145 165.0,145\" fill=\"#7de2c3\"/><text x=\"380\" y=\"173\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"#111\">Freedmen & pérégrins</text><polygon points=\"70.0,230 690.0,230 655.0,190 105.0,190\" fill=\"#aaa9a4\"/><text x=\"380\" y=\"218\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"#111\">Slaves</text></svg>",
+  "src": "Source: Sec 1 history workbook, ch. 4 “La romanisation” (Éditions CEC, 2020)",
+  "id": "qda0ae2a",
+  "seg": "Learn"
+ },
+ {
+  "cat": "school",
+  "profile": "A",
+  "learn": true,
+  "series": "school-A",
+  "step": 4,
+  "q": "Lesson: Becoming a Roman citizen",
+  "points": [
+   "Citizenship passed by BIRTH: children of citizens were citizens.",
+   "Freedmen and pérégrins could get it 3 ways: by BUYING it (for the very rich), after 25 YEARS in the army, or by the EMPEROR's decision.",
+   "In 212, Emperor Caracalla gave citizenship to ALL free people in the Empire, more than 30 million people. That made the provinces more loyal.",
+   "Rights: marry a citizen and make a will, own property, vote in the assemblies and become a magistrate, and be protected by Roman law, including appealing to the emperor. Duties: pay taxes for the army, and if rich, pay for public buildings and games."
+  ],
+  "tm": 120,
+  "min": 2,
+  "src": "Source: Sec 1 history workbook, ch. 4 “La romanisation” (Éditions CEC, 2020)",
+  "id": "q1127a567",
+  "seg": "Learn"
+ },
+ {
+  "cat": "school",
+  "profile": "A",
+  "learn": true,
+  "series": "school-A",
+  "step": 5,
+  "q": "Lesson: Roman law, still in our laws today",
+  "points": [
+   "Early on, laws were only passed on orally and weren't fair to everyone. Rome wrote them down so that justice would be the same for all citizens, whatever their rank or wealth.",
+   "The LAW OF THE TWELVE TABLES (around −451) was the first written code, engraved on 12 bronze tablets in the Forum. Emperor Hadrian's PERPETUAL EDICT came around 131.",
+   "3 principles we still use: PRESUMPTION OF INNOCENCE (you're innocent until proven guilty), judgments must rest on EVIDENCE, and the BURDEN OF PROOF is on the accuser.",
+   "Justitia, goddess of justice: the BLINDFOLD = impartiality, the SCALES = fairness, the SWORD = the power to punish."
+  ],
+  "tm": 120,
+  "min": 2,
+  "src": "Source: Sec 1 history workbook, ch. 4 “La romanisation” (Éditions CEC, 2020)",
+  "id": "qc5484809",
+  "seg": "Learn"
+ },
+ {
+  "cat": "school",
+  "profile": "A",
+  "learn": true,
+  "series": "school-A",
+  "step": 6,
+  "q": "Lesson: How soil forms",
+  "points": [
+   "SOIL is the loose top layer of Earth's crust, sitting on top of solid rock called the BEDROCK (roche mère).",
+   "It forms when bedrock slowly breaks down. Erosion (water, wind) carries rock fragments, which pile up.",
+   "Dead plants and animals decompose into ORGANIC MATTER, which makes soil dark. The dark, rich surface layer in forests is HUMUS.",
+   "Soil forms VERY slowly, so a young soil is very thin.",
+   "Soil is classified by the size of its mineral particles: clay, silt (limon), sand and gravel."
+  ],
+  "tm": 120,
+  "min": 2,
+  "vis": "<svg viewBox=\"0 0 760 230\" width=\"760\" height=\"230\" style=\"max-width:100%;height:auto\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Rubik,Arial,sans-serif\"><text x=\"20\" y=\"40\" font-size=\"22\" font-weight=\"800\" fill=\"#f6f4ef\">Particle size</text>\n<circle cx=\"80\" cy=\"120\" r=\"4\" fill=\"#ffe14d\"/><text x=\"80\" y=\"170\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"800\" fill=\"#f6f4ef\">Clay</text><text x=\"80\" y=\"198\" text-anchor=\"middle\" font-size=\"17\" fill=\"#aaa9a4\">&lt; 0.002 mm</text>\n<circle cx=\"260\" cy=\"120\" r=\"10\" fill=\"#ffe14d\"/><text x=\"260\" y=\"170\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"800\" fill=\"#f6f4ef\">Silt (limon)</text><text x=\"260\" y=\"198\" text-anchor=\"middle\" font-size=\"17\" fill=\"#aaa9a4\">0.002–0.05 mm</text>\n<circle cx=\"460\" cy=\"120\" r=\"20\" fill=\"#ffe14d\"/><text x=\"460\" y=\"170\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"800\" fill=\"#f6f4ef\">Sand</text><text x=\"460\" y=\"198\" text-anchor=\"middle\" font-size=\"17\" fill=\"#aaa9a4\">0.05–2 mm</text>\n<circle cx=\"660\" cy=\"115\" r=\"38\" fill=\"#ffe14d\"/><text x=\"660\" y=\"180\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"800\" fill=\"#f6f4ef\">Gravel</text><text x=\"660\" y=\"208\" text-anchor=\"middle\" font-size=\"17\" fill=\"#aaa9a4\">&gt; 2 mm</text></svg>",
+  "src": "Source: Sec 1 science textbook, 5.3 “Les types de sols” (ERPI)",
+  "id": "q17bbe6db",
+  "seg": "Learn"
+ },
+ {
+  "cat": "school",
+  "profile": "A",
+  "learn": true,
+  "series": "school-A",
+  "step": 7,
+  "q": "Lesson: The 4 types of soil",
+  "points": [
+   "CLAY soil (argileux): sticks together like modelling clay, leaves little space for air and water, and gets waterlogged in heavy rain.",
+   "SILTY soil (limoneux): holds together but crumbles when handled. Air and water move better than in clay, but it erodes faster in heavy rain.",
+   "SANDY soil (sableux): runs through your fingers and drains water FAST, so it can't hold enough water for most plants.",
+   "HUMUS-RICH soil (humifère): full of organic matter, and it holds water well.",
+   "No soil is “best”. It depends on the use. Good farm soil is a balance of clay, silt, sand and organic matter."
+  ],
+  "tm": 120,
+  "min": 2,
+  "src": "Source: Sec 1 science textbook, 5.3 “Les types de sols” (ERPI)",
+  "id": "q7c4d5925",
+  "seg": "Learn"
+ },
+ {
+  "cat": "school",
+  "profile": "A",
+  "learn": true,
+  "series": "school-A",
+  "step": 8,
+  "q": "Lesson: Basketball basics",
+  "points": [
+   "DRIBBLE with your fingertips, not your palm, at waist height, with your eyes UP. Use your other hand to shield the ball.",
+   "Shoot with B-E-E-F: Balance (feet shoulder-width, knees bent), Eyes (on the back of the rim), Elbow (under the ball at 90°), Follow-through (snap your wrist, like dipping your fingers in the basket).",
+   "Right-handed LAYUP: jump off your LEFT foot and drive your RIGHT knee up. Aim for the top corner of the small rectangle on the backboard.",
+   "Scoring: a basket = 2 points, beyond the 3-point line = 3, a free throw = 1."
+  ],
+  "tm": 120,
+  "min": 2,
+  "src": "Source: phys-ed handout, “Basketball Rules & Information”",
+  "id": "q20e2f579",
+  "seg": "Learn"
+ },
+ {
+  "cat": "school",
+  "profile": "A",
+  "q": "Put Rome's regimes in order:",
+  "o": [
+   "Republic → Monarchy → Empire",
+   "Monarchy → Republic → Empire",
+   "Empire → Republic → Monarchy",
+   "Monarchy → Empire → Republic"
+  ],
+  "a": 1,
+  "why": "Monarchy, then the Republic from −509, then the Empire from −27.",
+  "tm": 40,
+  "min": 1,
+  "src": "Source: Sec 1 history workbook, ch. 4 “La romanisation” (Éditions CEC, 2020)",
+  "id": "q1e71b440",
+  "seg": "Q",
+  "lesson": "q11896c0"
+ },
+ {
+  "cat": "school",
+  "profile": "A",
+  "q": "The Roman Empire lasted from −27 to 476. How long is that?",
+  "o": [
+   "449 years",
+   "476 years",
+   "503 years",
+   "527 years"
+  ],
+  "a": 2,
+  "why": "27 years before year 0 plus 476 years after = 503 years. Crossing from minus to plus, you ADD.",
+  "tm": 40,
+  "min": 1,
+  "src": "Source: Sec 1 history workbook, ch. 4 “La romanisation” (Éditions CEC, 2020)",
+  "id": "q8b079449",
+  "seg": "Q",
+  "lesson": "q11896c0"
+ },
+ {
+  "cat": "school",
+  "profile": "A",
+  "q": "“We confirm the nomination of a new emperor.” Who is speaking?",
+  "o": [
+   "The magistrates",
+   "The Senate",
+   "The assemblies of the people",
+   "The governors"
+  ],
+  "a": 1,
+  "why": "The Senate confirmed each new emperor. For example, Trajan was named by the army and the Senate in 98.",
+  "tm": 40,
+  "min": 1,
+  "src": "Source: Sec 1 history workbook, ch. 4 “La romanisation” (Éditions CEC, 2020)",
+  "id": "q2732adc4",
+  "seg": "Q",
+  "lesson": "q5b58e79b"
+ },
+ {
+  "cat": "school",
+  "profile": "A",
+  "q": "« Nous faisons payer les impôts aux habitants des provinces. » Qui parle?",
+  "o": [
+   "L'empereur",
+   "Le Sénat",
+   "Les gouverneurs et les hauts fonctionnaires",
+   "Les magistrats"
+  ],
+  "a": 2,
+  "why": "Les gouverneurs dirigent les provinces, collectent les impôts et y appliquent les lois.",
+  "tm": 40,
+  "min": 1,
+  "src": "Source: Sec 1 history workbook, ch. 4 “La romanisation” (Éditions CEC, 2020)",
+  "id": "qb65e4eb6",
+  "seg": "Q",
+  "lesson": "q5b58e79b"
+ },
+ {
+  "cat": "school",
+  "profile": "A",
+  "q": "Who were the Roman CITIZENS?",
+  "o": [
+   "Everyone in the Empire",
+   "Patricians and plebeians",
+   "Freedmen and pérégrins",
+   "Only the emperor"
+  ],
+  "a": 1,
+  "why": "Citizens = patricians + plebeians. Freedmen, pérégrins and slaves were not citizens.",
+  "tm": 40,
+  "min": 1,
+  "src": "Source: Sec 1 history workbook, ch. 4 “La romanisation” (Éditions CEC, 2020)",
+  "id": "qd7428e68",
+  "seg": "Q",
+  "lesson": "qda0ae2a"
+ },
+ {
+  "cat": "school",
+  "profile": "A",
+  "q": "What was an “affranchi”?",
+  "o": [
+   "A foreign soldier",
+   "A former slave who had been freed",
+   "A senator",
+   "A priest"
+  ],
+  "a": 1,
+  "why": "A slave freed by their master. Moving up was possible, but rare.",
+  "tm": 40,
+  "min": 1,
+  "src": "Source: Sec 1 history workbook, ch. 4 “La romanisation” (Éditions CEC, 2020)",
+  "id": "qee5d2789",
+  "seg": "Q",
+  "lesson": "qda0ae2a"
+ },
+ {
+  "cat": "school",
+  "profile": "A",
+  "q": "In 212, Emperor Caracalla…",
+  "o": [
+   "Abolished the Senate",
+   "Gave citizenship to all free inhabitants of the Empire",
+   "Freed all the slaves",
+   "Moved the capital"
+  ],
+  "a": 1,
+  "why": "Over 30 million people became full citizens overnight.",
+  "tm": 40,
+  "min": 1,
+  "src": "Source: Sec 1 history workbook, ch. 4 “La romanisation” (Éditions CEC, 2020)",
+  "id": "qb9a640ad",
+  "seg": "Q",
+  "lesson": "q1127a567"
+ },
+ {
+  "cat": "school",
+  "profile": "A",
+  "q": "Which was NOT a way for a pérégrin to become a citizen?",
+  "o": [
+   "Buying it",
+   "Serving 25 years in the army",
+   "A decision by the emperor",
+   "Winning the games at the Colosseum"
+  ],
+  "a": 3,
+  "why": "The 3 ways: buy it, serve 25 years in the army, or by the emperor's decision.",
+  "tm": 40,
+  "min": 1,
+  "src": "Source: Sec 1 history workbook, ch. 4 “La romanisation” (Éditions CEC, 2020)",
+  "id": "qaaa0312",
+  "seg": "Q",
+  "lesson": "q1127a567"
+ },
+ {
+  "cat": "school",
+  "profile": "A",
+  "q": "What does the “presumption of innocence” mean?",
+  "o": [
+   "The accused must prove they're innocent",
+   "The accused is considered innocent until proven guilty",
+   "Judges can decide without proof",
+   "Only citizens can be accused"
+  ],
+  "a": 1,
+  "why": "Before this, the accused had to prove their innocence. It's still in Canada's Charter of Rights today.",
+  "tm": 40,
+  "min": 1,
+  "src": "Source: Sec 1 history workbook, ch. 4 “La romanisation” (Éditions CEC, 2020)",
+  "id": "qe7afea87",
+  "seg": "Q",
+  "lesson": "qc5484809"
+ },
+ {
+  "cat": "school",
+  "profile": "A",
+  "q": "Sur la statue de Justitia, que représente le BANDEAU sur les yeux?",
+  "o": [
+   "La force",
+   "L'impartialité",
+   "La richesse",
+   "La religion"
+  ],
+  "a": 1,
+  "why": "Le bandeau = l'impartialité (ne prend aucun parti). La balance = l'équité, et le glaive = le pouvoir d'imposer des sanctions.",
+  "tm": 40,
+  "min": 1,
+  "src": "Source: Sec 1 history workbook, ch. 4 “La romanisation” (Éditions CEC, 2020)",
+  "id": "q1c03f035",
+  "seg": "Q",
+  "lesson": "qc5484809"
+ },
+ {
+  "cat": "school",
+  "profile": "A",
+  "q": "Why did Roman emperors have law codes written down?",
+  "o": [
+   "To make laws secret",
+   "So justice would be the same for everyone, and governors could refer to them",
+   "Because Latin was new",
+   "To sell them"
+  ],
+  "a": 1,
+  "why": "Written codes made justice fairer and gave provincial governors clear rules to follow from Rome.",
+  "tm": 40,
+  "min": 1,
+  "src": "Source: Sec 1 history workbook, ch. 4 “La romanisation” (Éditions CEC, 2020)",
+  "id": "q4a2e4a6e",
+  "seg": "Q"
+ },
+ {
+  "cat": "school",
+  "profile": "A",
+  "q": "Which document came FIRST?",
+  "o": [
+   "The Perpetual Edict",
+   "The Law of the Twelve Tables",
+   "Hammurabi's Code",
+   "Canada's Charter"
+  ],
+  "a": 2,
+  "why": "Hammurabi's Code is from about −1750, then the Twelve Tables (~−451), the Perpetual Edict (~131) and the Charter (1982). Like Rome, Hammurabi wrote laws so “the strong would not oppress the weak”.",
+  "tm": 40,
+  "min": 1,
+  "src": "Source: Sec 1 history workbook, ch. 4 “La romanisation” (Éditions CEC, 2020)",
+  "id": "q739ff650",
+  "seg": "Q"
+ },
+ {
+  "cat": "school",
+  "profile": "A",
+  "q": "What does SPQR stand for?",
+  "o": [
+   "Senate and People of Rome",
+   "Soldiers Protect Quickly Rome",
+   "Saint Peter's Quarter, Rome",
+   "Supreme Power of the Queen of Rome"
+  ],
+  "a": 0,
+  "why": "Senatus Populusque Romanus: “the Senate and the Roman people.” It fits the Republic better than the Empire, because under the Republic the people and the Senate held more power.",
+  "tm": 40,
+  "min": 1,
+  "src": "Source: Sec 1 history workbook, ch. 4 “La romanisation” (Éditions CEC, 2020)",
+  "id": "q519f326",
+  "seg": "Q"
+ },
+ {
+  "cat": "school",
+  "profile": "A",
+  "q": "In the Roman Forum, where did the Senate meet?",
+  "o": [
+   "The Tabularium",
+   "The Curia",
+   "The Temple of Vesta",
+   "The Basilica Julia"
+  ],
+  "a": 1,
+  "why": "The Curia. The Tabularium held the state archives, and the Temple of Vesta kept Rome's sacred fire burning.",
+  "tm": 40,
+  "min": 1,
+  "src": "Source: Sec 1 history workbook, ch. 4 “La romanisation” (Éditions CEC, 2020)",
+  "id": "q895fa3e2",
+  "seg": "Q"
+ },
+ {
+  "cat": "school",
+  "profile": "A",
+  "q": "The Basilica Julia had 2 functions. Which?",
+  "o": [
+   "Military and religious",
+   "Economic (trade) and judicial (trials)",
+   "Political and military",
+   "Cultural only"
+  ],
+  "a": 1,
+  "why": "It was used for trade and for trials. The Temple of Saturn held the public treasury (economic) and was a temple (cultural).",
+  "tm": 40,
+  "min": 1,
+  "src": "Source: Sec 1 history workbook, ch. 4 “La romanisation” (Éditions CEC, 2020)",
+  "id": "q57410e07",
+  "seg": "Q"
+ },
+ {
+  "cat": "school",
+  "profile": "A",
+  "q": "Compared with Greek women, Roman women could…",
+  "o": [
+   "Vote and become senators",
+   "Divorce, testify at a trial, inherit and manage their own property",
+   "Lead the army",
+   "Do nothing at all"
+  ],
+  "a": 1,
+  "why": "They were citizens but still excluded from politics and under a father's or husband's authority. Still, they had more freedom than Greek women.",
+  "tm": 40,
+  "min": 1,
+  "src": "Source: Sec 1 history workbook, ch. 4 “La romanisation” (Éditions CEC, 2020)",
+  "id": "qbf91e968",
+  "seg": "Q"
+ },
+ {
+  "cat": "school",
+  "profile": "A",
+  "q": "Quel était le pouvoir RELIGIEUX de l'empereur?",
+  "o": [
+   "Diriger l'armée",
+   "Contrôler la vie religieuse, nommer les prêtres et assurer le respect des cérémonies",
+   "Juger les conflits",
+   "Collecter les impôts"
+  ],
+  "a": 1,
+  "why": "Il était presque considéré comme un dieu. Le Sénat le reconnaissait souvent officiellement comme un dieu à sa mort.",
+  "tm": 40,
+  "min": 1,
+  "src": "Source: Sec 1 history workbook, ch. 4 “La romanisation” (Éditions CEC, 2020)",
+  "id": "qe65b57c6",
+  "seg": "Q"
+ },
+ {
+  "cat": "school",
+  "profile": "A",
+  "q": "Around which sea did Rome build its empire?",
+  "o": [
+   "The North Sea",
+   "The Black Sea",
+   "The Mediterranean",
+   "The Caribbean"
+  ],
+  "a": 2,
+  "why": "The Mediterranean, which the Romans called “Mare Nostrum”, meaning “our sea”.",
+  "tm": 40,
+  "min": 1,
+  "src": "Source: Sec 1 history workbook, ch. 4 “La romanisation” (Éditions CEC, 2020)",
+  "id": "q9eb2fbbb",
+  "seg": "Q"
+ },
+ {
+  "cat": "school",
+  "profile": "A",
+  "q": "One change between the Republic and the Empire, about the power of citizens:",
+  "o": [
+   "Citizens gained power",
+   "Citizens lost power: the assemblies only approved what the emperor wanted",
+   "Nothing changed",
+   "Only women could vote"
+  ],
+  "a": 1,
+  "why": "Institutions like the Senate stayed (continuity), but real power moved to the emperor (change).",
+  "tm": 40,
+  "min": 1,
+  "src": "Source: Sec 1 history workbook, ch. 4 “La romanisation” (Éditions CEC, 2020)",
+  "id": "q1f7d29ad",
+  "seg": "Q"
+ },
+ {
+  "cat": "school",
+  "profile": "A",
+  "q": "What is the “roche mère” (bedrock)?",
+  "o": [
+   "The top layer of soil",
+   "The solid rock the soil forms from",
+   "A type of clay",
+   "Humus"
+  ],
+  "a": 1,
+  "why": "The solid part of Earth's crust that slowly breaks down to form soil.",
+  "tm": 40,
+  "min": 1,
+  "src": "Source: Sec 1 science textbook, 5.3 “Les types de sols” (ERPI)",
+  "id": "qd30b6552",
+  "seg": "Q",
+  "lesson": "q17bbe6db"
+ },
+ {
+  "cat": "school",
+  "profile": "A",
+  "q": "Which particles are the SMALLEST?",
+  "o": [
+   "Sand",
+   "Silt (limon)",
+   "Clay (argile)",
+   "Gravel"
+  ],
+  "a": 2,
+  "why": "Clay particles are smaller than 0.002 mm. Then silt, sand, and gravel is the biggest (over 2 mm).",
+  "tm": 40,
+  "min": 1,
+  "src": "Source: Sec 1 science textbook, 5.3 “Les types de sols” (ERPI)",
+  "id": "qa70075f8",
+  "seg": "Q",
+  "lesson": "q17bbe6db"
+ },
+ {
+  "cat": "school",
+  "profile": "A",
+  "q": "Which soil drains water fastest?",
+  "o": [
+   "Clay",
+   "Silt",
+   "Sand",
+   "Humus-rich"
+  ],
+  "a": 2,
+  "why": "Sand particles are big with lots of space between them, so water runs right through.",
+  "tm": 40,
+  "min": 1,
+  "src": "Source: Sec 1 science textbook, 5.3 “Les types de sols” (ERPI)",
+  "id": "q91265328",
+  "seg": "Q",
+  "lesson": "q7c4d5925"
+ },
+ {
+  "cat": "school",
+  "profile": "A",
+  "q": "Quel type de sol contient beaucoup de matière organique et retient l'eau?",
+  "o": [
+   "Sol sableux",
+   "Sol humifère",
+   "Sol argileux",
+   "Sol limoneux"
+  ],
+  "a": 1,
+  "why": "Le sol humifère, grâce à sa grande quantité d'humus.",
+  "tm": 40,
+  "min": 1,
+  "src": "Source: Sec 1 science textbook, 5.3 “Les types de sols” (ERPI)",
+  "id": "qceede108",
+  "seg": "Q",
+  "lesson": "q7c4d5925"
+ },
+ {
+  "cat": "school",
+  "profile": "A",
+  "q": "A lab sample is 15% humus, 20% clay, 55% silt and 10% sand. What type of soil is it?",
+  "o": [
+   "Clay soil",
+   "Silty soil (limoneux)",
+   "Sandy soil",
+   "Humus-rich soil"
+  ],
+  "a": 1,
+  "why": "Silt is the biggest share (55%), so it's a silty soil. You classify by what's there in the largest amount.",
+  "tm": 60,
+  "min": 1,
+  "src": "Source: Sec 1 science textbook, 5.3 “Les types de sols” (ERPI)",
+  "id": "qd5260386",
+  "seg": "Q"
+ },
+ {
+  "cat": "school",
+  "profile": "A",
+  "q": "A soil whose particles stick together and leave little space for air and water is…",
+  "o": [
+   "Sandy",
+   "Clay",
+   "Gravel",
+   "Silty"
+  ],
+  "a": 1,
+  "why": "Clay soil: very fine particles packed tight. Some people call it “glaise”.",
+  "tm": 40,
+  "min": 1,
+  "src": "Source: Sec 1 science textbook, 5.3 “Les types de sols” (ERPI)",
+  "id": "q9e802a1b",
+  "seg": "Q"
+ },
+ {
+  "cat": "school",
+  "profile": "A",
+  "q": "For an aquarium filter that lets water and air through but blocks big organic bits, choose…",
+  "o": [
+   "Clay soil",
+   "Sandy soil",
+   "Humus-rich soil",
+   "Silty soil"
+  ],
+  "a": 1,
+  "why": "Sand lets water and air pass easily, and its grains still catch the bigger particles.",
+  "tm": 40,
+  "min": 1,
+  "src": "Source: Sec 1 science textbook, 5.3 “Les types de sols” (ERPI)",
+  "id": "qc3738b41",
+  "seg": "Q"
+ },
+ {
+  "cat": "school",
+  "profile": "A",
+  "q": "Mount Logan, Canada's highest mountain, is named after William Logan. Who was he?",
+  "o": [
+   "A hockey player",
+   "The first director of the Geological Survey of Canada",
+   "A prime minister",
+   "An astronaut"
+  ],
+  "a": 1,
+  "why": "Born in Montreal in 1798, he led Canada's first geological survey from 1842 and made a remarkably accurate geological map of Canada.",
+  "tm": 40,
+  "min": 1,
+  "src": "Source: Sec 1 science textbook, 5.3 “Les types de sols” (ERPI)",
+  "id": "q5b96368c",
+  "seg": "Q"
+ },
+ {
+  "cat": "school",
+  "profile": "A",
+  "q": "In B-E-E-F, what does the second E stand for?",
+  "o": [
+   "Energy",
+   "Elbow",
+   "Effort",
+   "Exit"
+  ],
+  "a": 1,
+  "why": "Balance, Eyes, ELBOW (under the ball at a 90° angle), Follow-through.",
+  "tm": 40,
+  "min": 1,
+  "src": "Source: phys-ed handout, “Basketball Rules & Information”",
+  "id": "qe2b434de",
+  "seg": "Q",
+  "lesson": "q20e2f579"
+ },
+ {
+  "cat": "school",
+  "profile": "A",
+  "q": "For a RIGHT-handed layup, which foot do you jump off?",
+  "o": [
+   "Right foot",
+   "Left foot",
+   "Both feet",
+   "Either"
+  ],
+  "a": 1,
+  "why": "Jump off the LEFT foot and drive the RIGHT knee up.",
+  "tm": 40,
+  "min": 1,
+  "src": "Source: phys-ed handout, “Basketball Rules & Information”",
+  "id": "q2dfc7720",
+  "seg": "Q",
+  "lesson": "q20e2f579"
+ },
+ {
+  "cat": "school",
+  "profile": "A",
+  "q": "You stop dribbling, then start dribbling again. What's that called?",
+  "o": [
+   "Traveling",
+   "Double dribble",
+   "A foul",
+   "A layup"
+  ],
+  "a": 1,
+  "why": "Double dribble, which also means dribbling with two hands at once. Once you stop, you must pass or shoot.",
+  "tm": 40,
+  "min": 1,
+  "src": "Source: phys-ed handout, “Basketball Rules & Information”",
+  "id": "qfecf8b18",
+  "seg": "Q"
+ },
+ {
+  "cat": "school",
+  "profile": "A",
+  "q": "Running with the ball without dribbling is…",
+  "o": [
+   "A double dribble",
+   "Traveling",
+   "A bounce pass",
+   "Legal"
+  ],
+  "a": 1,
+  "why": "Traveling, and the other team gets the ball.",
+  "tm": 40,
+  "min": 1,
+  "src": "Source: phys-ed handout, “Basketball Rules & Information”",
+  "id": "q48e9697d",
+  "seg": "Q"
+ },
+ {
+  "cat": "school",
+  "profile": "A",
+  "q": "For a bounce pass, where should the ball hit the floor?",
+  "o": [
+   "Right at your feet",
+   "About two-thirds of the way to your teammate",
+   "Right at your teammate's feet",
+   "Anywhere"
+  ],
+  "a": 1,
+  "why": "About two-thirds of the way, so it bounces up to your teammate's waist.",
+  "tm": 40,
+  "min": 1,
+  "src": "Source: phys-ed handout, “Basketball Rules & Information”",
+  "id": "q888245d5",
+  "seg": "Q"
+ },
+ {
+  "cat": "school",
+  "profile": "A",
+  "q": "The ball goes out of bounds. Who gets it?",
+  "o": [
+   "The team that touched it last",
+   "The team that did NOT touch it last",
+   "The team that's losing",
+   "Jump ball"
+  ],
+  "a": 1,
+  "why": "The last team to touch it loses possession, and the other team inbounds from the sideline.",
+  "tm": 40,
+  "min": 1,
+  "src": "Source: phys-ed handout, “Basketball Rules & Information”",
+  "id": "q151d996e",
+  "seg": "Q"
+ },
+ {
+  "cat": "school",
+  "profile": "A",
+  "q": "How many points is a free throw worth?",
+  "o": [
+   "1",
+   "2",
+   "3",
+   "0"
+  ],
+  "a": 0,
+  "why": "1 point each. A fouled player often gets 2 free throws.",
+  "tm": 40,
+  "min": 1,
+  "src": "Source: phys-ed handout, “Basketball Rules & Information”",
+  "id": "qb1cdf507",
+  "seg": "Q"
+ },
+ {
+  "cat": "school",
+  "profile": "A",
+  "q": "When dribbling, where should your eyes be?",
+  "o": [
+   "On the ball",
+   "Up, looking forward",
+   "On your feet",
+   "Closed"
+  ],
+  "a": 1,
+  "why": "Eyes up, so you can see teammates and defenders.",
+  "tm": 40,
+  "min": 1,
+  "src": "Source: phys-ed handout, “Basketball Rules & Information”",
+  "id": "q607fdca1",
+  "seg": "Q"
  }
 ]
